@@ -1,8 +1,8 @@
-Welcome to the *Takin* documentation!
-Note that this is the documentation for version 2.5.2, 
-_Takin's_ latest documentation can be found [here](https://code.ill.fr/scientific-software/takin/core/-/wikis/home).
+Welcome to the *Takin* documentation!  
+**Note that this is the documentation for version 2.5.2,
+_Takin's_ latest documentation can be found [here](https://code.ill.fr/scientific-software/takin/core/-/wikis/home).**
 
-<img src="https://code.ill.fr/scientific-software/takin/data/-/raw/master/res/icons/takin.svg?inline=false" width="10%" height="10%" title="Logo" alt="">
+<img src="https://raw.githubusercontent.com/ILLGrenoble/takin/master/data/res/icons/takin.svg" width="10%" height="10%" title="Logo" alt="">
 
 *Takin* is a software package for inelastic neutron scattering which features a full GUI, but can also be used as a library. It can be employed for [lattice and scattering plane visualisation](Basic-Usage), triple-axis and time-of-flight spectrometer [resolution calculation](Resolution-Calculation), planning of measurements using a live [convolution preview](Resolution-Convolution), and [convolution fitting](Convolution-Fitting).
 
