@@ -2,7 +2,7 @@
 
 ## Setup
 
-All demos for using the resolution convolution can be found on-line [here](https://code.ill.fr/scientific-software/takin/data/-/tree/master/demos/phonon). To use the demos, please download the data archive from [here](https://code.ill.fr/scientific-software/takin/data/-/archive/master/data-master.zip) and unpack it. If the repository is off-line, the phonon demo can alternatively be downloaded from [here](https://github.com/ILLGrenoble/takin/tree/master/data/demos/phonon).
+All demos for using the resolution convolution can be found on-line [here](https://code.ill.fr/scientific-software/takin/data/-/tree/master/demos/phonon). To use the demos, please download the data archive from [here](https://code.ill.fr/scientific-software/takin/data/-/archive/master/data-master.zip) and unpack it. If the repository is off-line, the files for the phonon demo can alternatively be downloaded from [here](https://github.com/ILLGrenoble/takin/tree/master/data/demos/phonon).
 
 
 ## Running the Phonon Simulation
