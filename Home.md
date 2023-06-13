@@ -27,6 +27,6 @@ _Takin's_ latest documentation can be found [here](https://code.ill.fr/scientifi
    - [Phonon Convolution](Phonon-Convolution-Tutorial)
 9. [Frequently Asked Questions](Frequently-Asked-Questions)
 10. Links
-   - [Code Repository](https://github.com/ILLGrenoble/takin)
-   - [Development Repositories](https://code.ill.fr/scientific-software/takin)
-   - [Takin's Website](https://wiki.mlz-garching.de/takin)
+    - [Code Repository](https://github.com/ILLGrenoble/takin)
+    - [Development Repositories](https://code.ill.fr/scientific-software/takin)
+    - [Takin's Website](https://wiki.mlz-garching.de/takin)
