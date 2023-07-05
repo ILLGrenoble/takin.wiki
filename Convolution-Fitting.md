@@ -93,13 +93,13 @@ output
 {
     ; a simplified copy of the original scan file for easier reading
     ; in an external plot program
-    scan_file        "my_scan.dat"
+    scan_file        "./my_scan.dat"
 
     ; a file describing the fit results
-    model_file       "my_model.dat"
+    model_file       "./my_model.dat"
 
     ; logs
-    log_file         "my_log.dat"
+    log_file         "./my_log.dat"
 
 
     ; show a plot at the end of the fit
