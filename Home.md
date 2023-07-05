@@ -1,5 +1,5 @@
 Welcome to the *Takin* documentation!  
-**Note that this is the documentation for version 2.5.2,
+**Note that this is the documentation for version 2.5.3,
 _Takin's_ latest documentation can be found [here](https://code.ill.fr/scientific-software/takin/core/-/wikis/home).**
 
 <img src="https://raw.githubusercontent.com/ILLGrenoble/takin/master/data/res/icons/takin.svg" width="10%" height="10%" title="Logo" alt="">
