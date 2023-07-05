@@ -28,11 +28,11 @@ input
 {
     ; file with the TAS scan
     ; multiple files can be entered with a ';' separator
-    scan_file       "my_measurement.dat"
+    scan_file       "./my_measurement.dat"
 
     ; fitting to the data of multiple scan files can be done by defining
-    ;scan_file_0     "my_measurement_0.dat"
-    ;scan_file_1     "my_measurement_1.dat"
+    ;scan_file_0     "./my_measurement_0.dat"
+    ;scan_file_1     "./my_measurement_1.dat"
     ; ...
 
     ; temperature column in the scan file
@@ -65,14 +65,14 @@ input
 
     ; the instrument definition created by
     ; the Takin resolution parameter dialog
-    instrument_file "my_instrument.taz"
+    instrument_file "./my_instrument.taz"
 
 
     ; which S(q,E) model to use?
     sqw_model       "py"
 
     ; S(q,E) input file. Here, a Python script
-    sqw_file        "my_sqw.py"
+    sqw_file        "./my_sqw.py"
 
     ; how is the temperature/field variable named
     ; the S(q,E) model? Here, "g_T" and "g_H" are
