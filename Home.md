@@ -26,5 +26,5 @@ Welcome to the *Takin* documentation!
 9. [Frequently Asked Questions](Frequently-Asked-Questions)
 10. Links
     - [Main Code Repository](https://github.com/ILLGrenoble/takin)
-    - [Internal Development Repositories](https://code.ill.fr/scientific-software/takin)
+    - [Historic Repositories](History)
     - [Takin's Website](https://wiki.mlz-garching.de/takin)
