@@ -9,24 +9,25 @@ Welcome to the *Takin* documentation!
    - [Installing Takin](Installing)
    - [Compiling Takin](Compiling)
    - [Repository Organisation](Repository-Organisation)
-2. [Basic Usage](Basic-Usage)
-3. [Resolution Calculation](Resolution-Calculation)
-4. [Resolution Convolution Simulation](Resolution-Convolution)
-5. [Resolution Convolution Fitting](Convolution-Fitting)
-6. Convolution Modules
+2. Using Takin
+   - [Basic Usage](Basic-Usage)
+   - [Resolution Calculation](Resolution-Calculation)
+   - [Resolution Convolution Simulation](Resolution-Convolution)
+   - [Resolution Convolution Fitting](Convolution-Fitting)
+3. Convolution Modules
    - [Magnon S(Q, E) Model](Magnon-S(Q,-E)-Model)
    - [Internal S(Q, E) Models](Internal-S(Q,-E)-Models)
-7. Convolution Scripting Modules
+4. Convolution Scripting Modules
    - [Python S(Q, E) Models](Python-S(Q,-E)-Models)
    - [Julia S(Q, E) Models](Julia-S(Q,-E)-Models)
    - [C++ S(Q, E) Models](C++-S(Q,-E)-Models)
-8. Tutorials
+5. Tutorials
    - [Magnon Convolution](Magnon-Convolution-Tutorial)
    - [Phonon Convolution](Phonon-Convolution-Tutorial)
-9. Miscellaneous
+6. Miscellaneous
    - [Frequently Asked Questions](Frequently-Asked-Questions)
    - [Raw Data File Format](Raw-Data-Files)
-10. Links
+7. Links
     - [Main Code Repository](https://github.com/ILLGrenoble/takin)
     - [Historic Repositories](History)
     - [Takin's Website](https://wiki.mlz-garching.de/takin)
