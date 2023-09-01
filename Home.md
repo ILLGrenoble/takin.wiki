@@ -25,7 +25,7 @@ Welcome to the *Takin* documentation!
    - [Phonon Convolution](Phonon-Convolution-Tutorial)
 9. Miscellaneous
    - [Frequently Asked Questions](Frequently-Asked-Questions)
-    -[Raw Data File Format](Raw-Data-Files)
+   - [Raw Data File Format](Raw-Data-Files)
 10. Links
     - [Main Code Repository](https://github.com/ILLGrenoble/takin)
     - [Historic Repositories](History)
