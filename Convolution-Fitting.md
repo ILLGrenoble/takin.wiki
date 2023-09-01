@@ -28,7 +28,7 @@ input
 {
     ; file with the TAS scan
     ; multiple files can be entered with a ';' separator
-    scan_file       "./my_measurement.dat"
+    scan_file        "./my_measurement.dat"
 
     ; fitting to the data of multiple scan files can be done by defining
     ;scan_file_0     "./my_measurement_0.dat"
@@ -36,16 +36,22 @@ input
     ; ...
 
     ; temperature column in the scan file
-    temp_col        "Ts"
+    temp_col         "Ts"
 
     ; field column in the scan file
     field_col        "Bs"
 
     ; counter column in the scan file
-    counts_col      "ctr1"
+    counts_col       "ctr1"
+
+    ; counter error column, leave undefined for automatic calculation
+    ;counts_err_col   "ctr1_err"
 
     ; monitor counter column in the scan file
-    monitor_col     "mon2"
+    monitor_col      "mon2"
+
+    ; monitor counter error column, leave undefined for automatic calculation
+    ;monitor_err_col  "mon2_err"
 
     ; normalise detector counts to monitor counts
     norm_to_monitor 1
@@ -93,13 +99,13 @@ output
 {
     ; a simplified copy of the original scan file for easier reading
     ; in an external plot program
-    scan_file        "./my_scan.dat"
+    scan_file         "./my_scan.dat"
 
     ; a file describing the fit results
-    model_file       "./my_model.dat"
+    model_file        "./my_model.dat"
 
     ; logs
-    log_file         "./my_log.dat"
+    log_file          "./my_log.dat"
 
 
     ; show a plot at the end of the fit
@@ -132,13 +138,13 @@ The fitting steps are described in the include file "my_settings.job" which is g
 montecarlo
 {
 	; number of Monte-Carlo neutrons
-	neutrons    10000
+	neutrons          10000
 
 	; perform a secondary convolution of the sample shape (still beta)
-	sample_positions    1
+	sample_positions  1
 
 	; keep the same random seed for more stability
-	recycle_neutrons    1
+	recycle_neutrons  1
 }
 
 
@@ -167,7 +173,7 @@ fitter
     do_fit        1
 
     ; which minimiser to use?
-    minimiser    "simplex"    ; "simplex" or "migrad"
+    minimiser     "simplex"    ; "simplex" or "migrad"
 
     ; which Minuit strategy?
     strategy      1         ; 0 (low), 1 (medium) or 2 (high)
