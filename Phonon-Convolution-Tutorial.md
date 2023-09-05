@@ -1,7 +1,7 @@
 [Back to Contents](Home).
 
 ## Setup
-All demos for the resolution convolution can be found [in the directory "data/demos" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
+All demos for the phonon resolution convolution can be found [in the directory "data/demos/phonon" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos/phonon). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it.
 
 
 ## Running the Phonon Simulation
