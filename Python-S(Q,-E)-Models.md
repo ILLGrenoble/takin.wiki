@@ -20,4 +20,4 @@ def TakinSqw(h, k, l, E):
 	return S
 ```
 
-Fully worked-out examples to build upon can be found [here](https://code.ill.fr/scientific-software/takin/core/-/tree/master/examples/sqw_py).
+Fully worked-out examples to build upon can be found [here](https://github.com/ILLGrenoble/takin/tree/master/core/examples/plugins/sqw_py).
