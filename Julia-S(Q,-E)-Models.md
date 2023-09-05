@@ -22,4 +22,4 @@ function TakinSqw(h::Float64, k::Float64, l::Float64, E::Float64)::Float64
 end
 ```
 
-A fully worked-out example to build upon can be found [here](https://code.ill.fr/scientific-software/takin/core/-/tree/master/examples/sqw_jl).
+A fully worked-out example to build upon can be found [here](https://github.com/ILLGrenoble/takin/tree/master/core/examples/plugins/sqw_jl).
