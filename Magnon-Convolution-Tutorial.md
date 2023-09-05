@@ -3,7 +3,7 @@
 
 ## Setup
 
-All demos for using the resolution convolution with the magnon calculator can be found [in the directory "data/demos" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
+All demos for using the resolution convolution with the magnon calculator can be found [in the directory "data/demos/magnon" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos/magnon). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
 
 ## Running the Magnon Simulation
 
