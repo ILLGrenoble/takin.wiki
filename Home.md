@@ -24,6 +24,7 @@ Welcome to the *Takin* documentation!
 5. Tutorials
    - [Magnon Convolution](Magnon-Convolution-Tutorial)
    - [Phonon Convolution](Phonon-Convolution-Tutorial)
+   - [Modelling Magnetic Structures](Modelling-Magnetic-Structures)
 6. Miscellaneous
    - [Frequently Asked Questions](Frequently-Asked-Questions)
    - [Raw Data File Format](Raw-Data-Files)
