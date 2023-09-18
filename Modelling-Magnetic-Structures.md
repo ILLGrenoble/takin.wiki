@@ -22,7 +22,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
 
 
 2. Before creating the couplings, it is useful to define a few variables:
-   - First go to the "Variables" tab to enter the coupling constants from table 1
+   - First, go to the "Variables" tab to enter the coupling constants from table 1
      in [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
      (Note that our order of the DMI vector components is changed with respect
      to the paper because of our choice of the reference couplings in the next step.):
@@ -53,7 +53,7 @@ Troubleshooting:
   - If you get the error "No couplings could be generated" click the "Calculate"
     button first or ensure that "Automatically Calculate" is enabled in
     the "Calculation" menu.
-  - If you don't see anything in the dispersion plot, try setting "Max. Weight"
+  - If you do not see anything in the dispersion plot, try setting "Max. Weight"
     to a lower value in order to clamp diverging spin-spin correlation factors at (000).
 
 
