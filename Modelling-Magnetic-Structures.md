@@ -49,7 +49,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - Generate the rest of the couplings by selecting the space group #198 P2_13
      and clicking "Generate".
 
-Troubleshooting:
+## Troubleshooting
   - If you get the error "No couplings could be generated" click the "Calculate"
     button first or ensure that "Automatically Calculate" is enabled in
     the "Calculation" menu.
