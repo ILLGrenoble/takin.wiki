@@ -1,7 +1,11 @@
-In this tutorial we re-create the theoretical model from [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
-in order to calculate the magnons of Cu2OSeO3.
+[Back to Contents](Home).
 
-The final model created here can also be found under
+As an example for modelling magnetic structures, we re-create the theoretical
+model of the compound Cu2OSeO3 given by 
+[(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
+in this tutorial and calculate its dynamics.
+
+The final model file that is created here can be found under
 [data/magnetic_models/Cu2OSeO3.magdyn](https://github.com/ILLGrenoble/takin/blob/master/data/magnetic_models/Cu2OSeO3.magdyn).
 
 
