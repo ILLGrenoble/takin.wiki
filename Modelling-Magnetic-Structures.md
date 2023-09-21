@@ -67,7 +67,7 @@ pre-defined dispersion branches.
 
 The files created here ("File" -> "Save As...") also serve as configuration files for
 the "Magnetic Dynamic" model source in *Takin's* *Resolution Convolution* dialog.
-This is shown in the next part of the tutorial.
+This is shown in the [next part of the tutorial](Magnon-Convolution-Tutorial).
 
 
 ## Troubleshooting
