@@ -6,7 +6,7 @@ model of the compound Cu2OSeO3 given by
 in this tutorial and calculate its dynamics.
 
 The final model file that is created here can be found under
-[data/demos/magnons_Cu2OSeO3/Cu2OSeO3.magdyn](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnons_Cu2OSeO3/Cu2OSeO3.magdyn).
+[data/demos/magnon_Cu2OSeO3/Cu2OSeO3.magdyn](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/Cu2OSeO3.magdyn).
 
 
 ## Creating the Model
