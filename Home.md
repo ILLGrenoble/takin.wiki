@@ -22,9 +22,9 @@ Welcome to the *Takin* documentation!
    - [Julia S(Q, E) Models](Julia-S(Q,-E)-Models)
    - [C++ S(Q, E) Models](C++-S(Q,-E)-Models)
 5. Tutorials
+   - [Modelling Magnetic Structures](Modelling-Magnetic-Structures)
    - [Magnon Convolution](Magnon-Convolution-Tutorial)
    - [Phonon Convolution](Phonon-Convolution-Tutorial)
-   - [Modelling Magnetic Structures](Modelling-Magnetic-Structures)
 6. Miscellaneous
    - [Frequently Asked Questions](Frequently-Asked-Questions)
    - [Raw Data File Format](Raw-Data-Files)
