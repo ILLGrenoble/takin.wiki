@@ -3,16 +3,19 @@
 
 ## Setup
 
-All demos for using the resolution convolution with the magnon calculator can be found [in the directory "data/demos/magnon" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos/magnon). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
+All demos for using the resolution convolution with the magnon calculator can be found [in the directory "data/demos/" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos/). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
+
+At the moment, two resolution convolution demos are available, a simple antiferromagnetic chain (directory "magnon") 
+and the magnons of Cu2OSeO3 (directory "magnon_Cu2OSeO3").
 
 
-## Running the Magnon Simulation
+## Running the Magnon Simulations
 
 Please follow these steps to run the demo magnon resolution convolution simulation in the graphical user interface.
 
 (1) Open the [convolution dialog](Resolution-Convolution) using "Resolution" -> "Convolution..." in *Takin's* main menu.
 
-(2) Select "File" -> "Open..." in the convolution dialog's menu and navigate to the folder where you downloaded and extracted the data archive (see above). Go to the sub-folder "data/demos/magnon" and open the file "magnon_convolution.taz".
+(2) Select "File" -> "Open..." in the convolution dialog's menu and navigate to the folder where you downloaded and extracted the data archive (see above). Go to one of the magnon sub-folders and open the file "magnon_convolution.taz".
 
 (2a) In case the plugin providing the [magnon model](Magnon-S(Q,-E)-Model) is not installed (i.e, when "Magnetic Dynamics" is not found as a possible model source), it can be built using the instructions [here](Compiling). After building and installing the module, *Takin* and these tutorial steps have to be restarted.
 
@@ -20,7 +23,7 @@ Please follow these steps to run the demo magnon resolution convolution simulati
 
 (4) You can visualise and change the magnetic model by loading it into the magnon caclulation module. To do so, select "Tools" -> "Magnetic Dynamics" in *Takin's* main window.
 
-(5) In the magnon dialog, select "File" -> "Open..." from the menu and select the file "antiferromagnetic_chain.magdyn" from the sub-folder "data/demos/magnon" of the extracted data archive. You can edit and save the model, and the results will be immediately visible in the convolution dialog when doing a re-simulation.
+(5) In the magnon dialog, select "File" -> "Open..." from the menu and select the corresponding "model.magdyn" file from one of the "magnon" sub-folders of the extracted data archive. You can edit and save the model, and the results will be immediately visible in the convolution dialog when doing a re-simulation.
 
 
 ## Simulating via Command Line
@@ -40,7 +43,7 @@ gnuplot -p -e "plot \"out.dat\" u 1:5 w points pt 7"
 
 The following files are used in the simulation:
 - "magnon_convolution.taz": This is the main file controlling the simulation job. Files of this type are created using the [convolution dialog](Resolution-Convolution), which can be found under "Resolution" -> "Convolution..." from *Takin's* main menu. In the convolution dialog (not *Takin's* main window), select "File" -> "Save As..." to write such a file.
-- "antiferromagnetic_chain.magdyn": This file describes the magnetic system and is used by the [magnon calculation module](Magnon-S(Q,-E)-Model). Files of this type are created using the magnetic dynamics tool, which can be found under "Tools" -> "Magnetic Dynamics..." in *Takin's* main menu.
+- "model.magdyn": This file describes the magnetic system and is used by the [magnon calculation module](Magnon-S(Q,-E)-Model). Files of this type are created using the magnetic dynamics tool, which can be found under "Tools" -> "Magnetic Dynamics..." in *Takin's* main menu.
 - "sample.taz": The information about the sample's lattice and scattering plane is contained in this file. Files of this type are created from *Takin's* main window by selecting "File" -> "Save As...".
 - "instr.taz": The instrument is described in this file. Files of this type are created using the [resolution calculation dialog](Resolution-Calculation), which can be opened from the menu of *Takin's* main window by selecting "Resolution" -> "Parameters...".
 
