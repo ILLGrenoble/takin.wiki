@@ -49,6 +49,27 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - Generate the rest of the couplings by selecting the space group #198 P2_13
      and clicking "Generate".
 
+
+## Plotting the Dispersion
+The dispersion relation can be plotted using the "Dispersion" tab on the right-hand side of the window.
+Enter a start and an end (hkl) coordinate as well as the number of points ("Q Count") to plot a specific branch.
+The thickness of the line corresponds to the value of the spin-spin correlation function.
+It can be adjusted using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
+
+The Hamiltonian as well as the spin-spin correlation matrices of individual Q points of 
+the spectrum can be calculated under the "Hamiltonian" tab.
+
+The "Coordinates" tab allows to save start and end (hkl) coordinates to quickly plot 
+pre-defined dispersion branches.
+
+
+## Resolution Convolution
+
+The files created here ("File" -> "Save As...") also serve as configuration files for
+the "Magnetic Dynamic" model source in *Takin's* *Resolution Convolution* dialog.
+This is shown in the next part of the tutorial.
+
+
 ## Troubleshooting
   - If you get the error "No couplings could be generated" click the "Calculate"
     button first or ensure that "Automatically Calculate" is enabled in
