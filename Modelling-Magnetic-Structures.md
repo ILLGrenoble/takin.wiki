@@ -78,5 +78,29 @@ This is shown in the [next part of the tutorial](Magnon-Convolution-Tutorial).
     to a lower value in order to clamp diverging spin-spin correlation factors at (000).
 
 
+## Further Infos: Importing from External Programs
+If you already have a magnetic model in another magnon calculation tool, you can try importing
+it using the table importer (select "Structure" -> "Import From Table..." in the menu):
+
+1. Paste the list of magnetic sites in the "Atom Positions Table" field and select the indices of
+   the columns using the spin boxes above.
+2.  Paste the list of magnetic couplings in the "Magnetic Couplings Table" field and also select
+   the correct column indices.
+3. Click "Import Atoms" and "Import Couplings" and verify that it has been correctly recognised.
+
+In [SpinW](https://spinw.org), for example, these two lists can be generated using these commands
+(where sw_obj names the *SpinW* object):
+> sw_obj.table("atom")  
+> sw_obj.table("bond", [], true)
+
+The output is not directly usable, though, you first have to remove all spaces which appear inside
+the columns, for example in entries like "{ ... }", as spaces serve as column delimiters in the importer.
+This can be done using the replace function in any text editor.
+
+Currently, you can use these column indices for importing *SpinW* tables (these may change at any time, though):
+- Atoms: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2,
+- Couplings: name=-1, atom1=10, atom2=12, Δx=2, Δy=3, Δz=4, J=16, DMIx=25, DMIy=26, DMIz=27, 1-Based: checked.
+
+
 ## References
 (Luo 2020) [Y. Luo, _et al._, Phys. Rev. B **101**, 144411 (2020), DOI: 10.1103/PhysRevB.101.144411](https://doi.org/10.1103/PhysRevB.101.144411).
