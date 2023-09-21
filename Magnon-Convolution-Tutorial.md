@@ -5,7 +5,7 @@
 
 All demos for using the resolution convolution with the magnon calculator can be found [in the directory "data/demos/" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos/). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
 
-At the moment, two resolution convolution demos are available, a simple antiferromagnetic chain (directory "magnon") 
+At the moment, two resolution convolution demos are available, a simple antiferromagnetic chain (directory "magnon_afm") 
 and the magnons of Cu2OSeO3 (directory "magnon_Cu2OSeO3").
 
 
@@ -21,7 +21,7 @@ Please follow these steps to run the demo magnon resolution convolution simulati
 
 (3) Click the "Start Sim." button to calculate a resolution-convolution simulation.
 
-(4) You can visualise and change the magnetic model by loading it into the magnon caclulation module. To do so, select "Tools" -> "Magnetic Dynamics" in *Takin's* main window.
+(4) You can visualise and change the magnetic model by loading it into the magnon calculation module. To do so, select "Tools" -> "Magnetic Dynamics" in *Takin's* main window.
 
 (5) In the magnon dialog, select "File" -> "Open..." from the menu and select the corresponding "model.magdyn" file from one of the "magnon" sub-folders of the extracted data archive. You can edit and save the model, and the results will be immediately visible in the convolution dialog when doing a re-simulation.
 
