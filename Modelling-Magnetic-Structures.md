@@ -79,8 +79,9 @@ This is shown in the [next part of the tutorial](Magnon-Convolution-Tutorial).
 
 
 ## Further Infos: Importing from External Programs
-If you already have a magnetic model in another magnon calculation tool, you can try importing
-it using the table importer (select "Structure" -> "Import From Table..." in the menu):
+If you have already created a magnetic model in another magnon calculation tool, you can
+alternatively try importing it using the table importer (select "Structure" -> 
+"Import From Table..." in the menu):
 
 1. Paste the list of magnetic sites in the "Atom Positions Table" field and select the indices of
    the columns using the spin boxes above.
@@ -89,7 +90,7 @@ it using the table importer (select "Structure" -> "Import From Table..." in the
 3. Click "Import Atoms" and "Import Couplings" and verify that it has been correctly recognised.
 
 In [SpinW](https://spinw.org), for example, these two lists can be generated using these commands
-(where sw_obj names the *SpinW* object):
+(where *sw_obj* names the *SpinW* object):
 > sw_obj.table("atom")  
 > sw_obj.table("bond", [], true)
 
