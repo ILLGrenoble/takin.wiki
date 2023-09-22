@@ -96,7 +96,8 @@ In [SpinW](https://spinw.org), for example, these two lists can be generated usi
 
 The output is not directly usable, though, you first have to remove all spaces which appear inside
 the columns, for example in entries like "{ ... }", as spaces serve as column delimiters in the importer.
-This can be done using the replace function in any text editor.
+This can be done using the replace function in any text editor. 
+(In the upcoming release, this is done automatically by checking the box "Unite Tokens" in the importer.)
 
 Currently, you can use these column indices for importing *SpinW* tables (these may change at any time, though):
 - Atoms: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2,
