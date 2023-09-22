@@ -8,8 +8,8 @@ resolution convolution module.
 
 All demos for using the resolution convolution with the magnon calculator can be found [in the directory "data/demos/" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos/). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
 
-At the moment, two resolution convolution demos are available, a simple antiferromagnetic chain (directory "magnon_afm") 
-and the magnons of Cu2OSeO3 (directory "magnon_Cu2OSeO3").
+At the moment, two resolution convolution demos are available, a simple antiferromagnetic chain (directory "magnon_afm") and the magnons of Cu2OSeO3 (directory "magnon_Cu2OSeO3").
+A tutorial on how to generate these input model files is available [here](Modelling-Magnetic-Structures).
 
 
 ## Running the Magnon Simulations
