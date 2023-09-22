@@ -1,5 +1,8 @@
 [Back to Contents](Home).
 
+This tutorial shows how *Takin's* magnon calculation module interfaces with the 
+resolution convolution module.
+
 
 ## Setup
 
