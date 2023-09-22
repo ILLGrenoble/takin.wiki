@@ -1,15 +1,24 @@
 [Back to Contents](Home).
 
-As an example for modelling magnetic structures, we re-create the theoretical
-model of the compound Cu2OSeO3 given by 
+This tutorial introduces *Takin's* magnon calculator.
+
+The final model files that are created here can be found under
+- [data/demos/magnon_afm/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_afm/model.magdyn) and 
+- [data/demos/magnon_Cu2OSeO3/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/model.magdyn).
+
+
+## Creating a Simple Model
+To demonstrate the basic functionality of the magnon calculator,
+we create a simple one-dimensional antiferromagnetic spin chain.
+
+TODO
+
+
+## Creating a Complex Model
+As an example for modelling complex magnetic structures, we re-create the 
+theoretical model of the compound Cu2OSeO3 given by
 [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
 in this tutorial and calculate its dynamics.
-
-The final model file that is created here can be found under
-[data/demos/magnon_Cu2OSeO3/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/model.magdyn).
-
-
-## Creating the Model
 
 The 16 copper atoms in the unit cell form four effective tetrahedral clusters with spin 1,
 as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411).
@@ -64,7 +73,6 @@ pre-defined dispersion branches.
 
 
 ## Resolution Convolution
-
 The files created here ("File" -> "Save As...") also serve as configuration files for
 the "Magnetic Dynamic" model source in *Takin's* [resolution convolution](Resolution-Convolution) dialog.
 This is shown in the [next part of the tutorial](Magnon-Convolution-Tutorial).
