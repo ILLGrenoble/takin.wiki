@@ -31,4 +31,4 @@ Welcome to the *Takin* documentation!
 7. Links
     - [Main Code Repository](https://github.com/ILLGrenoble/takin)
     - [Historic Repositories](History)
-    - [Takin's Website](https://wiki.mlz-garching.de/takin)
+    - [Takin's Website](https://www.ill.eu/takin)
