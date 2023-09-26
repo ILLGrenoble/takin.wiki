@@ -34,7 +34,9 @@ For advanced usage, fitting can be done via the command line.
 
 (8) While the exporter tries to set some useful default values, it is best to check the settings for the fitter by opening the generated job file in a text editor. An explanation of most of the settings can be found [here](Convolution-Fitting).
 
-(9) The fitting job can be run using, where "exported.job" is the file generated in step (7):
+(9) The fitting job can be run using, where "exported.job" is the file generated in step 7:
 ```
 takin.sh --convofit exported.job
 ```
+Normally, a *gnuplot* window should open to show the progress of the fit. If this is not the case,
+please check that ["output/plot_term"](Convolution-Fitting) is set to a valid output backend.
