@@ -24,3 +24,17 @@ Each parameter in the Python S(Q, E) model script (here: "sqw_phonon.py") which 
 (5) If at least one parameter has been declared a fit parameter, the convolution fitting can be started by clicking "Start Fit".
 
 (6) If the curve appears to be completely at zero in the plot window, try increasing the "Scale" factor, for example to "1e4" or "1e5". 
+
+
+## Fitting via Command Line
+
+For advanced usage, fitting can be done via the command line.
+
+(7) Select "File" -> "Export to Convofit..." to generate a job file for the command line fitter. The file should ideally be placed into the same directory with the other files.
+
+(8) While the exporter tries to set some useful default values, it is best to check the settings for the fitter by opening the generated job file in a text editor. An explanation of most of the settings can be found [here](Convolution-Fitting).
+
+(9) The fitting job can be run using, where "exported.job" is the file generated in step (7):
+```
+takin.sh --convofit exported.job
+```
