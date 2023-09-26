@@ -4,6 +4,7 @@ The convolution fitter finds the best least-squares fit of one or several free p
 
 The convolution fitter can be used either directly form the GUI or alternatively from the command line.
 
+
 ## GUI Version
 
 If a simulation has already been set up [in the "Convolution" dialog](Resolution-Convolution), a resolution convolution fit can simply be performed by designating S(Q, E) model variables as open fit parameters:
@@ -14,9 +15,11 @@ If a simulation has already been set up [in the "Convolution" dialog](Resolution
 
 (3) Once the parameters are set up, click on "Start Fit".
 
+
 ## Command Line Version
 
-The fitter is called on the command line by: "takin --convofit my_fit.job". The input job file "my_fit.job" in this example has the following structure:
+The fitter is called on the command line by: "takin --convofit my_fit.job". The input job file "my_fit.job" in this example has the structure given below.
+These files can also be generated using [the "Convolution" dialog](Resolution-Convolution) by selecting "File" -> "Export to Convofit...".
 
 Calling "convofit" without command-line arguments shows its global options.
 
