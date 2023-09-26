@@ -34,9 +34,16 @@ For advanced usage, fitting can be done via the command line.
 
 (8) While the exporter tries to set some useful default values, it is best to check the settings for the fitter by opening the generated job file in a text editor. An explanation of most of the settings can be found [here](Convolution-Fitting).
 
-(9) The fitting job can be run using, where "exported.job" is the file generated in step 7:
+(9) The fitting job can be run using, where "phonon_simple_py.job" is the file generated in step 7 (this file is also already provided for comparison):
 ```
-takin.sh --convofit exported.job
+takin.sh --convofit phonon_simple_py.job
 ```
 Normally, a *gnuplot* window should open to show the progress of the fit. If this is not the case,
 please check that ["output/plot_term"](Convolution-Fitting) is set to a valid output backend.
+
+(10) The output of the fitting process in written to the files given in the section "output" of the job file. "output/log_file" contains the command line log, "output/model_file" the final convoluted theory curve, and "output/scan_file" a simplified copy of the original scan file for easier plotting. For the "phonon_simple_py.job" example, you can plot the results using:
+```
+gnuplot -p -e "plot \
+    \"scphonon_simple_py.dat\" u 1:2:3 w yerrorbars pt 7 title \"Data\", \
+    \"modphonon_simple_py.dat\" u 1:2 w lines lw 2 title \"Theory\""
+```
