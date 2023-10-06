@@ -1,6 +1,6 @@
 [Back to Contents](Home).
 
-The format consists of a grid in the _Q_ = (_h_, _k_, _l_) coordinates, which enumerates the energies and dynamical structure factors per _Q_ point. This format is used by the "Uniform Grid" model source in the [resolution convolution module](resolution-convolution module).
+The format consists of a grid in the _Q_ = (_h_, _k_, _l_) coordinates, which enumerates the energies and dynamical structure factors per _Q_ point. This format is used by the "Uniform Grid" model source in the [resolution convolution module](Resolution-Convolution).
 
 The format of these files consists of **a header**, followed by **a data block** and **an index block**, which have the following layout:
 
