@@ -28,6 +28,7 @@ Welcome to the *Takin* documentation!
 6. Miscellaneous
    - [Frequently Asked Questions](Frequently-Asked-Questions)
    - [Raw Data File Format](Raw-Data-Files)
+   - [Uniform Grid File Format](Uniform-Grid-Files)
 7. Links
     - [Main Code Repository](https://github.com/ILLGrenoble/takin)
     - [Historic Repositories](History)
