@@ -2,7 +2,7 @@
 
 The format consists of a grid in the _Q_ = (_h_, _k_, _l_) coordinates, which enumerates the energies and dynamical structure factors per _Q_ point. This format is used by the "Uniform Grid" model source in the [resolution convolution module](Resolution-Convolution).
 
-The format of these files consists of **a header**, followed by **a data block** and **an index block**, which have the following layout:
+The format of these binary files consists of **a header**, followed by **a data block** and **an index block**, which have the following layout:
 
 - Header format:
     - 8 bytes (std::size_t): offset of index block
