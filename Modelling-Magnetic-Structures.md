@@ -11,22 +11,22 @@ The final model files that are created here can be found under
 To demonstrate the basic functionality of the magnon calculator,
 we create a simple one-dimensional antiferromagnetic spin chain.
 
-1. In the first step, one atom is placed:
+1. In the first step, one magnetic site is placed:
    - In *Takin's* main window select "Tools" -> "Magnetic Dynamics".
-   - In the *Magnetic Dynamics* tool select the "Atoms" tab and enter an a site
+   - In the *Magnetic Dynamics* tool select the "Sites" tab and enter an a site
      with the coordinates (0, 0, 0), and |S| = 1.
 
 2. Next we create the couplings, which will generate the spin chain:
-   - Go to the "Couplings" tab and enter an interaction between the atom
+   - Go to the "Couplings" tab and enter an interaction between the site
      and the corresponding one in the next cell using the parameters:  
-     Atom 1 = 0, Atom 2 = 0, Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = 0.5.
-   - If you wish to see more atoms in the chain, you can add more couplings having J = 0, e.g.:  
-     Atom 1 = 0, Atom 2 = 0, Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
+     Site 1 = 0, Site 2 = 0, Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = 0.5.
+   - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
+     Site 1 = 0, Site 2 = 0, Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
 
 3. Since the structure is non-commensurate, enter the following ordering vector:  
    Oh = 0.5, Ok = 0, Ol = 0.
 
-4. Clicking on "View..." shows a 3-d representation of the atoms and their couplings.
+4. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
 
 
 ## Creating a Complex Model
@@ -40,7 +40,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
 
 1. In the first step, the spin sites are created using these steps:
    - In *Takin's* main window select "Tools" -> "Magnetic Dynamics".
-   - In the *Magnetic Dynamics* tool select the "Atoms" tab and enter an a site
+   - In the *Magnetic Dynamics* tool select the "Sites" tab and enter a site
      with the coordinates (0, 0, 0), and |S| = 1.
    - To generate the other sites, enter the space group #198 P2_13 and click "Generate".
 
@@ -106,11 +106,11 @@ If you have already created a magnetic model in another magnon calculation tool,
 alternatively try importing it using the table importer (select "Structure" -> 
 "Import From Table..." in the menu):
 
-1. Paste the list of magnetic sites in the "Atom Positions Table" field and select the indices of
+1. Paste the list of magnetic sites in the "Magnetic Sites Table" field and select the indices of
    the columns using the spin boxes above.
 2.  Paste the list of magnetic couplings in the "Magnetic Couplings Table" field and also select
    the correct column indices.
-3. Click "Import Atoms" and "Import Couplings" and verify that it has been correctly recognised.
+3. Click "Import Sites" and "Import Couplings" and verify that it has been correctly recognised.
 
 In [SpinW](https://spinw.org), for example, these two lists can be generated using these commands
 (where *sw_obj* names the *SpinW* object):
@@ -123,8 +123,8 @@ This can be done using the replace function in any text editor.
 (In the upcoming release, this is done automatically by checking the box "Unite Tokens" in the importer.)
 
 Currently, you can use these column indices for importing *SpinW* tables (these may change at any time, though):
-- Atoms: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2,
-- Couplings: name=-1, atom1=10, atom2=12, Δx=2, Δy=3, Δz=4, J=16, DMIx=25, DMIy=26, DMIz=27, 1-Based: checked.
+- Sites: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2,
+- Couplings: name=-1, site1=10, site2=12, Δx=2, Δy=3, Δz=4, J=16, DMIx=25, DMIy=26, DMIz=27, 1-Based: checked.
 
 
 ## References
