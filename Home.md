@@ -26,7 +26,7 @@ Welcome to the *Takin* documentation!
    - [Magnon Convolution](Magnon-Convolution-Tutorial)
    - [Phonon Convolution](Phonon-Convolution-Tutorial)
 6. Miscellaneous
-   - [Frequently Asked Questions](Frequently-Asked-Questions)
+   - [Frequently Asked Questions and Notes](Frequently-Asked-Questions)
    - [Raw Data File Format](Raw-Data-Files)
    - [Uniform Grid File Format](Uniform-Grid-Files)
 7. Links
