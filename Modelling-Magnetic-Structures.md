@@ -28,6 +28,7 @@ we create a simple one-dimensional antiferromagnetic spin chain.
 
 4. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
 
+### Python Scripting
 Instead of using the graphical user-interface, the same model can also be created via a *Python* 
 scripting interface. A full example script can be found in the file 
 [data/demos/magnon_afm/calc.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_afm/calc.py).
@@ -75,6 +76,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - Generate the rest of the couplings by selecting the space group #198 P2_13
      and clicking "Generate".
 
+### Python Scripting
 Alternatively, an example *Python* script performing the same steps automatically can be found in the files
 - [data/demos/magnon_Cu2OSeO3/calc.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/calc.py) and
 - [data/demos/magnon_Cu2OSeO3/calc2.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/calc2.py),
