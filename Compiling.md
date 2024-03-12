@@ -14,3 +14,10 @@
 - Copy the plugin to the plugin directory:
   - On Mac: `cp libmagnonmod.dylib ~/.takin/plugins/`,
   - On Linux: `cp libmagnonmod.so ~/.takin/plugins/`.
+
+
+## Compiling the Magnetic Dynamics *Python* Package
+- After having cloned the source repository (see first point above in "Compiling Takin"), go to the module's directory: `cd takin/mag-core/tools_py/magdyn/`.
+- Create a "build" directory: `mkdir build && cd build`.
+- Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
+- Install the *Python* package: `sudo make install`.
