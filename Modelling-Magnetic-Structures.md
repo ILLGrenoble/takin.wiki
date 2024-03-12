@@ -28,6 +28,10 @@ we create a simple one-dimensional antiferromagnetic spin chain.
 
 4. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
 
+Instead of using the graphical user-interface, the same model can also be created via a *Python* 
+scripting interface. A full example script can be found in the file 
+[data/demos/magnon_afm/calc.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_afm/calc.py).
+
 
 ## Creating a Complex Model
 As an example for modelling complex magnetic structures, we re-create the 
@@ -43,7 +47,6 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - In the *Magnetic Dynamics* tool select the "Sites" tab and enter a site
      with the coordinates (0, 0, 0), and |S| = 1.
    - To generate the other sites, enter the space group #198 P2_13 and click "Generate".
-
 
 2. Before creating the couplings, it is useful to define a few variables:
    - First, go to the "Variables" tab to enter the coupling constants from table 1
@@ -62,7 +65,6 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
      If this flexibility is not needed, hard-coding the constants in the
      "Couplings" tab works just as well.
 
-
 3. Finally, we model the couplings between the sites using the following steps:
    - Go to the "Couplings" tab to generate the interactions between the spin
      sites that are shown in figure 1 (d) of the paper [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411).
@@ -72,6 +74,9 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
      and (0.5 0 0.5) using the J2 and D2 constants.
    - Generate the rest of the couplings by selecting the space group #198 P2_13
      and clicking "Generate".
+
+Alternatively, an example *Python* script performing the same steps automatically can be found here  
+[data/demos/magnon_Cu2OSeO3/calc.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/calc.py).
 
 
 ## Plotting the Dispersion
