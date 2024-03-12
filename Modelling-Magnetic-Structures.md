@@ -80,8 +80,9 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
 Alternatively, an example *Python* script performing the same steps automatically can be found in the files
 - [data/demos/magnon_Cu2OSeO3/calc.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/calc.py) and
 - [data/demos/magnon_Cu2OSeO3/calc2.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/calc2.py),
+
 where the first script demonstrates the generation of the magnetic structure,
-and the second one shows how to load and use a saved magnetic structure.
+and the second one shows how to load and use an already saved structure.
 
 
 ## Plotting the Dispersion
