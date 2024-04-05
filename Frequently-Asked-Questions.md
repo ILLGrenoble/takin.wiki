@@ -9,3 +9,4 @@
 
 ## Notes
 - Scan files from PSI that were created by their new *Nicos* system seem to set "PARAM: FX=1" for kf=const mode. For the moment you have to manually change this in the file to read "PARAM: FX=2" for *Takin* to correctly interpret it.
+- Nexus files from ILL can have wrong scattering planes, you have to manually correct them for the moment.
