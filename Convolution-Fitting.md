@@ -37,6 +37,15 @@ input
     ;scan_file_0     "./my_measurement_0.dat"
     ;scan_file_1     "./my_measurement_1.dat"
     ; ...
+    ; model parameters (see below) can be overriden for individual scan files
+    ;sqw_set_params_0 "g_my_param = 123.4"
+    ;sqw_set_params_1 "g_my_param = 543.2"
+    ; ...
+    ; the instrument (see below) can also be overriden for individual scan files
+    ;instrument_file_0 "./my_instrument_a.taz"
+    ;instrument_file_1 "./my_instrument_b.taz"
+    ; ...
+
 
     ; temperature column in the scan file
     temp_col         "Ts"
@@ -220,4 +229,13 @@ fit_parameters
     ; fit parameter
     fixed   "1 1 1 0 "
 }
+
+
+tolerances
+{
+    ; how far can (hkl) scan points be from the scattering plane
+    ; to be still considered inside it? units: 1/A
+    plane_dist 0.001
+}
+
 ```
