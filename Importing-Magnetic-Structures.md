@@ -24,7 +24,7 @@ Currently, you can use these column indices for importing *SpinW* tables (these 
 
 
 ## Importing From Sunny
-In [Sunny](https://github.com/SunnySuite/Sunny.jl) these two lists can be generated using these commands
+In [Sunny](https://github.com/SunnySuite/Sunny.jl) these two lists can be generated using this script
 (where *magsys* names the *System* object):
 ```
 using Printf
