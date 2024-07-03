@@ -23,6 +23,7 @@ Welcome to the *Takin* documentation!
    - [C++ S(Q, E) Models](C++-S(Q,-E)-Models)
 5. Tutorials
    - [Modelling Magnetic Structures](Modelling-Magnetic-Structures)
+   - [Importing Magnetic Structures](Importing-Magnetic-Structures)
    - [Magnon Convolution](Magnon-Convolution-Tutorial)
    - [Phonon Convolution](Phonon-Convolution-Tutorial)
 6. Miscellaneous
