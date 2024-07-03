@@ -39,9 +39,9 @@ for (r, s) in zip(magsys.crystal.positions, magsys.dipoles)
     global site_idx += 1
 end
 
+term_idx = 1
 @printf("\n# %6s %8s %8s %8s %8s %8s %10s %10s %10s %10s\n",
     "name", "site1", "site2", "dx", "dy", "dz", "J", "DMIx", "DMIy", "DMIz")
-term_idx = 1
 for interaction in magsys.interactions_union
     for p in interaction.pair
         J = 0.
