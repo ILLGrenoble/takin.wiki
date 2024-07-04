@@ -44,8 +44,8 @@ term_idx = 1
     "name", "site1", "site2", "dx", "dy", "dz", "J", "DMIx", "DMIy", "DMIz")
 for interaction in magsys.interactions_union
     for p in interaction.pair
-        J = 0.
-        dmi = [ 0., 0., 0. ]
+        local J = 0.
+        local dmi = [ 0., 0., 0. ]
 
         if length(p.bilin) == 1
             J = p.bilin[1]
