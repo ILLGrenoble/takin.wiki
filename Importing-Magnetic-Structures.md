@@ -20,7 +20,7 @@ In [SpinW](https://spinw.org) these two lists can be generated using these comma
 Currently, you can use these column indices for importing *SpinW* tables (these may change at any time, though):
 - Sites: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2,
 - Couplings: name=-1, site1=10, site2=12, Δx=2, Δy=3, Δz=4, J=16, DMIx=25, DMIy=26, DMIz=27,
-- Options: 1-Based: checked, Unite Tokens: checked.
+- Options: 1-Based Indices: ☑, Unite Tokens: ☑, Ignore Symmetric: ☐.
 
 
 ## Importing From Sunny
@@ -68,4 +68,4 @@ end
 Please use these column indices for importing *Sunny* tables:
 - Sites: name=0, x=1, y=2, z=3, Sx=4, Sy=5, Sz=6, |S|=7,
 - Couplings: name=0, site1=1, site2=2, Δx=3, Δy=4, Δz=5, J=6, DMIx=7, DMIy=8, DMIz=9,
-- Options: 1-Based: checked, Unite Tokens: unchecked.
+- Options: 1-Based Indices: ☑, Unite Tokens: ☐, Ignore Symmetric: ☑.
