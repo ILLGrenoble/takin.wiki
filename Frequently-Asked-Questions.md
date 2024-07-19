@@ -1,6 +1,8 @@
 [Back to Contents](Home).
 
 ## Frequently Asked Questions
+- Why is *Takin's* sample rocking angle (a3) different than at instrument X?
+  Different instrument control systems have different conventions on where the sample angle's zero position is. When using different programs, you should either only use the deltas of this angle or find out the offset -- usually a multiple of π/2 -- between the systems.
 - Why does the resolution convolution [simulation](Resolution-Convolution) or [fit](Convolution-Fitting) not start?  
   This might be due to a configuration error or -- in the case of [*Python* S(Q, E) models](Python-S(Q,-E)-Models) -- a syntax error in the *Python* script file. As the convolution tool delegates the actual work to sub-processes, it does not directly show errors from these processes. Instead any errors can be found in the log file (in *Takin's* main window select "Help" -> "Log..." from the menu) or on the console if *Takin* is launched from the command line.
 - Will fitting/data treatment feature X be added to the *Scan Viewer*?  
