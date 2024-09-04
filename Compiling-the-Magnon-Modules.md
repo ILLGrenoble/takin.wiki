@@ -1,5 +1,13 @@
 [Back to Contents](Home).
 
+## Paths
+The magnon code consists of the following sub-modules:
+- The basic calculation library can be found in the file [tlibs2/libs/magdyn.h](https://github.com/ILLGrenoble/takin/blob/master/tlibs2/libs/magdyn.h).
+- The code for the GUI is in the directory [mag-core/tools/magdyn](https://github.com/ILLGrenoble/takin/tree/master/mag-core/tools/magdyn).
+- The code for the Python scripting interface can be found in the directory [mag-core/tools_py/magdyn](https://github.com/ILLGrenoble/takin/tree/master/mag-core/tools_py/magdyn).
+- The code for the resolution plug-in module is in the folder [magnon-plugin](https://github.com/ILLGrenoble/takin/tree/master/magnon-plugin).
+
+
 ## Compiling the Magnetic Dynamics GUI as Stand-Alone Program
 - After having cloned the source repository (see [Compiling Takin](Compiling)), go to the module's directory: `cd takin/mag-core/tools/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
