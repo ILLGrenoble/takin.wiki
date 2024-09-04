@@ -1,5 +1,11 @@
 [Back to Contents](Home).
 
+## Compiling the Magnetic Dynamics Package as Stand-Alone Program
+- After having cloned the source repository (see [Compiling Takin](Compiling)), go to the module's directory: `cd takin/mag-core/tools/magdyn/`.
+- Create a "build" directory: `mkdir build && cd build`.
+- Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
+
+
 ## Compiling the Magnetic Dynamics Plug-In Module
 - After having cloned the source repository (see [Compiling Takin](Compiling)), go to the plugin's directory: `cd takin/magnon-plugin`.
 - Create a "build" directory: `mkdir build && cd build`.
@@ -15,9 +21,3 @@
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
 - Install the *Python* package: `sudo make install`.
-
-
-## Compiling the Magnetic Dynamics Package as Stand-Alone Program
-- After having cloned the source repository (see [Compiling Takin](Compiling)), go to the module's directory: `cd takin/mag-core/tools/magdyn/`.
-- Create a "build" directory: `mkdir build && cd build`.
-- Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
