@@ -8,7 +8,7 @@ Welcome to the *Takin* documentation!
 1. Setup
    - [Installing Takin](Installing)
    - [Compiling Takin](Compiling)
-   - [Compiling the Magnon Modues](Compiling-the-Magnon-Modules)
+   - [Compiling the Magnon Modules](Compiling-the-Magnon-Modules)
    - [Repository Organisation](Repository-Organisation)
 2. Using Takin
    - [Basic Usage](Basic-Usage)
