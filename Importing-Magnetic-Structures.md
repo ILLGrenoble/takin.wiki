@@ -30,7 +30,7 @@ Currently, you can use these column indices for importing *SpinW* tables (these 
 - Sites using the "atom" table: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2.
 - Sites using the "mag" table: name=1, x=7, y=8, z=9, Sx=4, Sy=5, Sz=6, |S|=3.
 - Couplings using the "bond" table: name=-1, site1=10, site2=12, Δx=2, Δy=3, Δz=4, J=16, DMIx=25, DMIy=26, DMIz=27.
-- Options: 1-Based Indices: ☑, Unite Tokens: ☑, Ignore Symmetric: ☐.
+- Options: 1-Based Indices: ☑, Unite Tokens: ☑, Ignore Symmetric: ☐, Clear Existing: ☑.
 
 
 ## Importing From Sunny
@@ -78,4 +78,4 @@ end
 Please use these column indices for importing *Sunny* tables:
 - Sites: name=0, x=1, y=2, z=3, Sx=4, Sy=5, Sz=6, |S|=7,
 - Couplings: name=0, site1=1, site2=2, Δx=3, Δy=4, Δz=5, J=6, DMIx=7, DMIy=8, DMIz=9,
-- Options: 1-Based Indices: ☑, Unite Tokens: ☐, Ignore Symmetric: ☑.
+- Options: 1-Based Indices: ☑, Unite Tokens: ☐, Ignore Symmetric: ☑, Clear Existing: ☑.
