@@ -12,14 +12,24 @@ alternatively try importing it using the table importer (select "Structure" ->
 
 
 ## Importing From SpinW
-In [SpinW](https://spinw.org) these two lists can be generated using these commands
-(where *sw_obj* names the *SpinW* object):
-> sw_obj.table("atom")  
+In [SpinW](https://spinw.org) these two lists can be generated using the following commands
+(where *sw_obj* names the *SpinW* object).
+
+The magnetic sites list can be generated using either
+> sw_obj.table("atom")
+
+or
+> sw_obj.table("mag")
+
+where the latter also contains the spin directions and the full magnetic unit cell in case incommensurate structures are calculated using extended commensurate structures.
+
+The magnetic couplings are generated using
 > sw_obj.table("bond", [], true)
 
 Currently, you can use these column indices for importing *SpinW* tables (these may change at any time, though):
-- Sites: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2,
-- Couplings: name=-1, site1=10, site2=12, Δx=2, Δy=3, Δz=4, J=16, DMIx=25, DMIy=26, DMIz=27,
+- Sites using the "atom" table: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2.
+- Sites using the "mag" table: name=1, x=7, y=8, z=9, Sx=4, Sy=5, Sz=6, |S|=3.
+- Couplings using the "bond" table: name=-1, site1=10, site2=12, Δx=2, Δy=3, Δz=4, J=16, DMIx=25, DMIy=26, DMIz=27.
 - Options: 1-Based Indices: ☑, Unite Tokens: ☑, Ignore Symmetric: ☐.
 
 
