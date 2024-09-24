@@ -2,7 +2,7 @@
 
 ## Paths
 The magnon code consists of the following sub-modules:
-- The basic calculation library can be found in the file [tlibs2/libs/magdyn.h](https://github.com/ILLGrenoble/takin/blob/master/tlibs2/libs/magdyn.h).
+- The basic calculation library can be found in the directory [tlibs2/libs/magdyn](https://github.com/ILLGrenoble/takin/tree/master/tlibs2/libs/magdyn).
 - The code for the GUI is in the directory [mag-core/tools/magdyn](https://github.com/ILLGrenoble/takin/tree/master/mag-core/tools/magdyn).
 - The code for the Python scripting interface can be found in the directory [mag-core/tools_py/magdyn](https://github.com/ILLGrenoble/takin/tree/master/mag-core/tools_py/magdyn).
 - The code for the resolution plug-in module is in the folder [magnon-plugin](https://github.com/ILLGrenoble/takin/tree/master/magnon-plugin).
