@@ -31,7 +31,8 @@ for the exchange interaction, and
 
 for the list of single-ion anisotropy matrices.
 
-Currently, you can use these column indices for importing *SpinW* tables (these may change at any time, though):
+In newer versions of *Takin* the column indices for importing *SpinW* site and coupling tables
+can be set using the "Set Indices" buttons, otherwise you can also enter them manually:
 - Sites using the "atom" table: name=0, x=3, y=4, z=5, Sx=-1, Sy=-1, Sz=-1, |S|=2.
 - Sites using the "mag" table: name=1, x=7, y=8, z=9, Sx=4, Sy=5, Sz=6, |S|=3.
 - Couplings using the "bond" table: name=-1, site1=10, site2=12, Δx=2, Δy=3, Δz=4, J=16, DMIx=25, DMIy=26, DMIz=27, Jgen=-1.
@@ -81,7 +82,8 @@ for interaction in magsys.interactions_union
 end
 ```
 
-Please use these column indices for importing *Sunny* tables:
+In newer versions of *Takin* the column indices for importing *Sunny* site and coupling tables
+can be set using the "Set Indices" buttons, otherwise you can also enter them manually:
 - Sites: name=0, x=1, y=2, z=3, Sx=4, Sy=5, Sz=6, |S|=7.
 - Couplings: name=0, site1=1, site2=2, Δx=3, Δy=4, Δz=5, J=6, DMIx=7, DMIy=8, DMIz=9, Jgen=-1.
 - Options: 1-Based Indices: ☑, Unite Tokens: ☐, Ignore Symmetric: ☑, Clear Existing: ☑.
