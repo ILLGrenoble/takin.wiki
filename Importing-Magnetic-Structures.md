@@ -82,6 +82,6 @@ end
 ```
 
 Please use these column indices for importing *Sunny* tables:
-- Sites: name=0, x=1, y=2, z=3, Sx=4, Sy=5, Sz=6, |S|=7,
-- Couplings: name=0, site1=1, site2=2, Δx=3, Δy=4, Δz=5, J=6, DMIx=7, DMIy=8, DMIz=9,
+- Sites: name=0, x=1, y=2, z=3, Sx=4, Sy=5, Sz=6, |S|=7.
+- Couplings: name=0, site1=1, site2=2, Δx=3, Δy=4, Δz=5, J=6, DMIx=7, DMIy=8, DMIz=9, Jgen=-1.
 - Options: 1-Based Indices: ☑, Unite Tokens: ☐, Ignore Symmetric: ☑, Clear Existing: ☑.
