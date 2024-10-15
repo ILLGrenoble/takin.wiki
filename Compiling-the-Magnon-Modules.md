@@ -9,7 +9,9 @@ The magnon code consists of the following sub-modules:
 
 
 ## Compiling the Magnetic Dynamics GUI as Stand-Alone Program
-- After having cloned the source repository (see [Compiling Takin](Compiling)), go to the module's directory: `cd takin/mag-core/tools/magdyn/`.
+- After having cloned the source repository (see [Compiling Takin](Compiling)), go to the module's directory: `cd takin/mag-core`.
+- Download the external libraries: `../setup/externals/setup_externals_mag.sh`.
+- Go to the GUI's directory: `cd tools/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the binary: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
 - The stand-alone program can be launched via `./takin_magdyn`.
