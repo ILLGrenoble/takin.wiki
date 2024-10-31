@@ -47,10 +47,10 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 
 1. Open the convolution fitter using "Resolution" -> "Convolution..." in *Takin's* main menu.
 
-2. Click "..." next to the field "Resolution File" and select the provided instrument file, "instr.taz".
+2. Click "..." next to the field "Resolution File" and select the provided instrument file, [instr.taz](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/instr.taz).
    This file contains all the parameters of the neutron-optical components needed for resolution calculation.
 
-3. Tick the check box left to "Measurement" and click "..." to choose the provided data file, "data.dat".
+3. Tick the check box left to "Measurement" and click "..." to choose the provided data file, [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data.dat).
    Apart from the scan data, the headers of the data file also contains sample information which is needed to transform
    between the lab and crystal coordinates systems.
 
@@ -73,9 +73,9 @@ They are not yet correct, so the calculated curve will be off.
    and checking the box "Fit".
    Click "Apply" and "Start Fit". If everything is set up correctly, the fitter should find the correct constant of Jafm = 1.
 
-9. Fit the "Jafm" parameter for the "data2.dat" file.
+9. Fit the "Jafm" parameter for the [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data2.dat) file.
 
-10. Fit the magnon linewidth "sig" for the "data3.dat" file. Here, the temperature is 20 K and Jafm = 1.
+10. Fit the magnon linewidth "sig" for the [data3.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data3.dat) file. Here, the temperature is 20 K and Jafm = 1.
 
 
 
