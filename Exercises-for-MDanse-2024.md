@@ -58,7 +58,7 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
    in exercise 1b.
 
 5. You can change model parameters by clicking on "Parameters...". 
-   Choose a linewidth "sigma" of 0.5 meV and a temperature "T" of 10 K and click apply.
+   Choose a linewidth "sigma" of 0.5 meV and a temperature "T" of 10 K and click "Apply".
 
 6. Click on "Start Sim." to simulate a resolution convolution using the current parameters.
 They are not yet correct, so the calculated curve will be off.
