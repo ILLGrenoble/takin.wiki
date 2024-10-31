@@ -82,7 +82,7 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 
 
 # Exercise 2: Using a custom Python model for a 1d ferromagnetic spin chain
-To demonstrate both *Takin's* plug-in mechanism and linear spin-wave theory, 
+To demonstrate both *Takin's* plug-in mechanism and the mathematics of linear spin-wave theory, 
 we directly implement a 1d ferromagnetic chain without the Magdyn program.
 For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file "fm.py" (TODO: File and link). 
 The most important (and only mandatory) interface function for *Takin* is "TakinSqw(h, k, l, E)", 
