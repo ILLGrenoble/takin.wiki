@@ -2,7 +2,7 @@
 
 This tutorial is used for the ILL's MDanse School 2024, it introduces *Magdyn*, *Takin's* magnon calculator.
 
-*Takin* is available via the [ILL's data analysis](https://visa.ill.fr) cluster, 
+*Takin* is available via the [ILL's data analysis cluster](https://visa.ill.fr), 
 or can be installed using one of the binary packages [here](https://www.ill.eu/takin).
 
 
