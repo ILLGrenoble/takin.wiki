@@ -30,7 +30,7 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
 6. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
 
 
-## Exercise 1b: Plotting the dispersion
+## Exercise 1b: Calculating the dispersion
 1. The dispersion relation can be plotted using the "Dispersion" tab on the right-hand side of the window.
 Enter a start and an end (hkl) coordinate as well as the number of points ("Q Count") to plot a specific branch,
 for the 1d spin chain along x choose (000) as start and (100) as end Q coordinate.
