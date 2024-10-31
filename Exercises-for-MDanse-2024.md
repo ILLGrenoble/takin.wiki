@@ -1,0 +1,43 @@
+[Back to Contents](Home).
+
+This tutorial was used for the ILL's MDanse School 2024, it introduces *Takin's* magnon calculator.
+
+
+# Exercise 1: Resolution convolution fit on a 1d antiferromagnetic spin chain.
+
+## Exercise 1a: Modelling an 1d antiferromagnetic chain
+First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin/Magdyn*.
+
+1. Select "Tools" -> "Magnetic Dynamics..." from the main window's menu.
+
+2. In the first step, one magnetic site is placed: Select the "Sites" tab 
+   and enter an a site with the coordinates (0, 0, 0), and |S| = 1.
+
+3. Next we create the couplings, which will generate the spin chain:
+   - Go to the "Couplings" tab and enter an interaction between the site
+     and the corresponding one in the next cell using the parameters:  
+     Site 1 = 0, Site 2 = 0, Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = 0.5.
+   - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
+     Site 1 = 0, Site 2 = 0, Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
+
+4. Since the structure is non-commensurate, enter the following ordering vector:  
+   Oh = 0.5, Ok = 0, Ol = 0.
+
+5. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
+
+
+## Exercise 1b: Plotting the dispersion
+1. The dispersion relation can be plotted using the "Dispersion" tab on the right-hand side of the window.
+Enter a start and an end (hkl) coordinate as well as the number of points ("Q Count") to plot a specific branch,
+for the 1d spin chain along x choose (000) as start and (100) as end Q coordinate.
+
+2. The thickness of the line corresponds to the value of the spin-spin correlation function.
+For the antiferromagnetic chain you should notice that the correlation function diverges at the points
+of the magnetic satellites at (0.5 0 0). You may therefore need to adjust the plotted line thickness 
+using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
+
+3. Save the model you have created using "File" -> "Save As...". We will use it for resolution convolution in the next step.
+
+
+## Exercise 1c: Resolution convolution
+TODO
