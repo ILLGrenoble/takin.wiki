@@ -47,7 +47,7 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 
 1. Open the convolution fitter using "Resolution" -> "Convolution..." in *Takin's* main menu.
 
-2. Click "..." next to the field "Resolution File" and select the provided instrument file, [instr.taz](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/instr.taz).
+2. Click "..." next to the field "Resolution File" and select the provided instrument file, [instr.taz](https://github.com/ILLGrenoble/takin/blob/master/data/instruments/thales_h111_h111.taz).
    This file contains all the parameters of the neutron-optical components needed for resolution calculation.
 
 3. Tick the check box left to "Measurement" and click "..." to choose the provided data file, [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data.dat).
