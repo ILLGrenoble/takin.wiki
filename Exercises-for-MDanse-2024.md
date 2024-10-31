@@ -97,6 +97,10 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 
 1. Set up everything as in exercise 1c, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data.dat).
 
-2. As "Model Source" choose "Python Scripting", click "Browse..." and choose the provided "fm.py" file.
+2. As "Model Source" choose "Python Scripting", click "Browse..." and select the provided "fm.py" file.
 
-TODO
+3. In the parameters dialog ("Parameters...") set the temperature to 50 K and apply the settings.
+
+4. Click "Start Sim." In the "Plot" tab, set the scaling and offset parameters to 30 and 1e-3, respectively.
+
+5. Fit the magnon linewidth by declaring it a fit parameter in the parameters dialog.
