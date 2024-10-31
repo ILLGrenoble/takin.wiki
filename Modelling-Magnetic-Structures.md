@@ -14,14 +14,14 @@ we create a simple one-dimensional antiferromagnetic spin chain.
 1. In the first step, one magnetic site is placed:
    - In *Takin's* main window select "Tools" -> "Magnetic Dynamics".
    - In the *Magnetic Dynamics* tool select the "Sites" tab and enter an a site
-     with the coordinates (0, 0, 0), and |S| = 1.
+     with the coordinates (0, 0, 0), and |S| = 1 and a name for the site, for example "spin".
 
 2. Next we create the couplings, which will generate the spin chain:
    - Go to the "Couplings" tab and enter an interaction between the site
      and the corresponding one in the next cell using the parameters:  
-     Site 1 = 0, Site 2 = 0, Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = 0.5.
+     Site 1 = "spin", Site 2 = "spin", Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = 0.5.
    - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
-     Site 1 = 0, Site 2 = 0, Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
+     Site 1 = "spin", Site 2 = "spin", Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
 
 3. Since the structure is non-commensurate, enter the following ordering vector:  
    Oh = 0.5, Ok = 0, Ol = 0.
