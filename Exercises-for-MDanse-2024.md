@@ -73,6 +73,10 @@ They are not yet correct, so the calculated curve will be off.
    and checking the box "Fit".
    Click "Apply" and "Start Fit". If everything is set up correctly, the fitter should find the correct constant of Jafm = 1.
 
+9. Fit the "Jafm" parameter for the "data2.dat" file.
+
+10. Fit the magnon linewidth "sig" for the "data3.dat" file. Here, the temperature is 20 K and Jafm = 1.
+
 
 
 # Exercise 2: Using a custom Python model for a 1d ferromagnetic chain
