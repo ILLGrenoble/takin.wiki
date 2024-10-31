@@ -21,7 +21,7 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
    - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
      Site 1 = "spin", Site 2 = "spin", Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
 
-4. Since the structure is incommensurate, i.e. the magnetic unit cell is half the size of the nuclear one,
+4. Since the structure is incommensurate, i.e. the magnetic Brillouin zone is half the size of the nuclear one,
    enter the following ordering vector:  
    Oh = 0.5, Ok = 0, Ol = 0 and the rotation axis Nh = 0, Nk = 1, Nl = 0.
 
