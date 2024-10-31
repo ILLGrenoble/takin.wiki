@@ -28,7 +28,7 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
    This way it can later be used as a parameter for fitting.
    Go to the "Variables" tab, add a new variable named "Jafm" and give it a value, for example 0.5.
 
-6. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
+6. Clicking on "View..." shows a 3d representation of the magnetic sites and their couplings.
 
 
 ## Exercise 1b: Calculating the dispersion
