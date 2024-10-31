@@ -47,7 +47,6 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
    using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
    You can also disable the Bose factor to get a clearer picture: Select "Calculation" in the menu and de-select "Use Bose Factor".
 
-
 3. Save the model you have created using "File" -> "Save As...", for example under the name "model.magdyn".
    We will use it for resolution convolution in the next step.
 
@@ -57,7 +56,7 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
 
 1. Clear the previous model using "File" -> "New". (Save before!)
 
-2. Create two spins named "up" and "down" at positions (0, 0, 0) and (1, 0, 0) 
+2. Create two magnetic sites named "up" and "down" at positions (0, 0, 0) and (1, 0, 0), 
    having spins (0, 0, 1) and (0, 0, -1), respectively. As before, the total spin S is 1.
 
 3. Create two couplings: One between "up" and "down" with distance ("Cell Δx") 0, 
