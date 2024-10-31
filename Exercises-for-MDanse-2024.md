@@ -1,9 +1,9 @@
 [Back to Contents](Home).
 
-This tutorial was used for the ILL's MDanse School 2024, it introduces *Takin's* magnon calculator.
+This tutorial is used for the ILL's MDanse School 2024, it introduces *Magdyn*, *Takin's* magnon calculator.
 
 
-# Exercise 1: Resolution convolution fit on a 1d antiferromagnetic spin chain.
+# Exercise 1: Resolution convolution fitting of a 1d antiferromagnetic spin chain.
 
 ## Exercise 1a: Modelling an 1d antiferromagnetic chain
 First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin/Magdyn*.
@@ -16,14 +16,18 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
 3. Next we create the couplings, which will generate the spin chain:
    - Go to the "Couplings" tab and enter an interaction between the site
      and the corresponding one in the next cell using the parameters:  
-     Site 1 = 0, Site 2 = 0, Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = 0.5.
+     Site 1 = 0, Site 2 = 0, Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = Jafm.
    - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
      Site 1 = 0, Site 2 = 0, Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
 
 4. Since the structure is non-commensurate, enter the following ordering vector:  
    Oh = 0.5, Ok = 0, Ol = 0.
 
-5. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
+5. Notice that in step 3, we specified a variable name, "Jafm", for the in the "Exch. J" column instead of a constant.
+   This way it can later be used as a parameter for fitting.
+   Go to the "Variables" tab, add a new variable named "Jafm" and give it a value, for example 0.5.
+
+6. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
 
 
 ## Exercise 1b: Plotting the dispersion
@@ -39,5 +43,16 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 3. Save the model you have created using "File" -> "Save As...". We will use it for resolution convolution in the next step.
 
 
-## Exercise 1c: Resolution convolution
-TODO
+## Exercise 1c: Resolution convolution fitting
+
+1. Open the convolution fitter using "Resolution" -> "Convolution..." in *Takin's* main menu.
+
+2. Click "..." next to the field "Resolution File" and select the provided instrument file, "instr.taz".
+   This file contains all the parameters of the neutron-optical components needed for resolution calculation.
+
+3. Tick the check box left to "Measurement" and click "..." to choose the provided data file, "data.dat".
+   Apart from the scan data, the headers of the data file also contains sample information which is needed to transform
+   between the lab and crystal coordinates systems.
+
+4. Select "Magnetic Dynamics" in the field "Model Source". Click "Browse..." and select the model file that you created 
+   in exercise 1b.
