@@ -52,10 +52,10 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
 1. Clear the previous model using "File" -> "New". (Save before!)
 
 2. Create two spins named "up" and "down" at positions (0, 0, 0) and (1, 0, 0) 
-   having spins (0, 0, 1) and (0, 0, -1), respectively. As before the total spin S is 1.
+   having spins (0, 0, 1) and (0, 0, -1), respectively. As before, the total spin S is 1.
 
 3. Create two couplings: One between "up" and "down" with distance ("Cell Δx") 0, 
-   the other one between "down" and "up" with a distance of 2. (Why 2? Visualise the structure.)
+   the other one between "down" and "up" with a distance of 2. (Why 2? Visualise the structure!)
    Use the same exchange variable Jafm = 1 as in exercise 1a for both couplings.
 
 4. If everything is set up correctly (also think of lowering the "Max. Weight!"),
