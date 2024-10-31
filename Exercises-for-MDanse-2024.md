@@ -16,7 +16,8 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
 3. Next we create the couplings, which will generate the spin chain:
    - Go to the "Couplings" tab and enter an interaction between the site
      and the corresponding one in the next cell using the parameters:  
-     Site 1 = "spin", Site 2 = "spin" (where "spin" is the name of the site that was chosen above), Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = Jafm.
+     Site 1 = "spin", Site 2 = "spin" (where "spin" is the name of the site that was chosen above), 
+     Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = Jafm.
    - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
      Site 1 = "spin", Site 2 = "spin", Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
 
@@ -55,14 +56,14 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
    Apart from the scan data, the headers of the data file also contains sample information which is needed to transform
    between the lab and crystal coordinates systems.
 
-4. Select "Magnetic Dynamics" in the field "Model Source". Click "Browse..." and select the model file that you created 
-   in exercise 1b.
+4. Select "Magnetic Dynamics" in the field "Model Source". 
+   Click "Browse..." and select the model file that you created in exercise 1b, e.g. "model.magdyn".
 
 5. You can change model parameters by clicking on "Parameters...". 
    Choose a linewidth "sigma" of 0.5 meV and a temperature "T" of 10 K and click "Apply".
 
 6. Click on "Start Sim." to simulate a resolution convolution using the current parameters.
-They are not yet correct, so the calculated curve will be off.
+   They are not yet correct, so the calculated curve will be off.
 
 7. In the "Plot" tab choose an absolute scaling parameter ("Scale") of 22 and an "offset" of 7e-4.
    The offset is the background of the instrument, the scaling parameter scales the correlation function,
