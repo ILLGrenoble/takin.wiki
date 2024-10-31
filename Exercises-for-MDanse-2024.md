@@ -51,6 +51,7 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 
 2. Click "..." next to the field "Resolution File" and select the provided instrument file, [instr.taz](https://github.com/ILLGrenoble/takin/blob/master/data/instruments/thales_h111_h111.taz).
    This file contains all the parameters of the neutron-optical components needed for resolution calculation.
+   Make sure that both the monochromator and the analyser are not focusing by setting "M. Focus" and "A. Focus" both to "Flat".
 
 3. Tick the check box left to "Measurement" and click "..." to choose the provided data file, [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data.dat).
    Apart from the scan data, the headers of the data file also contains sample information which is needed to transform
