@@ -56,3 +56,19 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 
 4. Select "Magnetic Dynamics" in the field "Model Source". Click "Browse..." and select the model file that you created 
    in exercise 1b.
+
+5. You can change model parameters by clicking on "Parameters...". 
+   Choose a linewidth "sigma" of 0.5 meV and a temperature "T" of 10 K and click apply.
+
+6. Click on "Start Sim." to simulate a resolution convolution using the current parameters.
+They are not yet correct, so the calculated curve will be off.
+
+7. In the "Plot" tab choose an absolute scaling parameter ("Scale") of 22 and an "offset" of 7e-4.
+   The offset is the background of the instrument, the scaling parameter scales the correlation function,
+   which is not normalised by default.
+
+8. The calculated curve should now be in the correct scale, but still is not correct because the exchange constant "Jafm"
+   does not correspond to the data. 
+   Go back to the model parameters dialog ("Parameters...") and declare "Jafm" a fit variable by setting an "Error" of, e.g., 0.5
+   and checking the box "Fit".
+   Click "Apply" and "Start Fit". If everything is set up correctly, the fitter should find the correct constant of Jafm = 1.
