@@ -75,7 +75,7 @@ They are not yet correct, so the calculated curve will be off.
 
 9. Fit the "Jafm" parameter for the [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data2.dat) file.
 
-10. Fit the magnon linewidth "sig" for the [data3.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data3.dat) file. Here, the temperature is 20 K and Jafm = 1.
+10. Fit the magnon linewidth "sig" for the [data3.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data3.dat) file. Here, the temperature is T = 20 K and Jafm = 1.
 
 
 
