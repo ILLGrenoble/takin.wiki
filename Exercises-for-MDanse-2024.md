@@ -40,7 +40,8 @@ For the antiferromagnetic chain you should notice that the correlation function 
 of the magnetic satellites at (0.5 0 0). You may therefore need to adjust the plotted line thickness 
 using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 
-3. Save the model you have created using "File" -> "Save As...". We will use it for resolution convolution in the next step.
+3. Save the model you have created using "File" -> "Save As...", for example under the name "model.magdyn".
+   We will use it for resolution convolution in the next step.
 
 
 ## Exercise 1c: Resolution convolution fitting
