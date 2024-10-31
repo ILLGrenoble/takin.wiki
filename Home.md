@@ -27,6 +27,7 @@ Welcome to the *Takin* documentation!
    - [Importing Magnetic Structures](Importing-Magnetic-Structures)
    - [Magnon Convolution](Magnon-Convolution-Tutorial)
    - [Phonon Convolution](Phonon-Convolution-Tutorial)
+   - [Exercises used for the MDanse School 2024](Exercises-for-MDanse-2024)
 6. Miscellaneous
    - [Frequently Asked Questions and Notes](Frequently-Asked-Questions)
    - [Raw Data File Format](Raw-Data-Files)
