@@ -46,7 +46,24 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
    We will use it for resolution convolution in the next step.
 
 
-## Exercise 1c: Resolution convolution fitting
+## Exercise 1c: Modelling a 1d antiferromagnetic chain (alternative way)
+Incommensurate magnetic structures can alternatively be modeled by extended commensurate structures.
+
+1. Clear the previous model using "File" -> "New". (Save before!)
+
+2. Create two spins named "up" and "down" at positions (0, 0, 0) and (1, 0, 0) 
+   having spins (0, 0, 1) and (0, 0, -1), respectively. As before the total spin S is 1.
+
+3. Create two couplings: One between "up" and "down" with distance ("Cell Δx") 0, 
+   the other one between "down" and "up" with a distance of 2. (Why 2? Visualise the structure.)
+   Use the same exchange variable Jafm = 1 as in exercise 1a for both couplings.
+
+4. If everything is set up correctly (also think of lowering the "Max. Weight!"),
+   it should give the same dispersion and correlation as before.
+
+
+
+## Exercise 1d: Resolution convolution fitting
 
 1. Open the convolution fitter using "Resolution" -> "Convolution..." in *Takin's* main menu.
 
@@ -96,7 +113,7 @@ Each parameter in the *Python* script which is global and whose name begins with
 directly from within *Takin* and that can also be defined as a fit parameter. 
 In the convolution dialog, these parameters can be inspected and modified by clicking on the "Parameters..." button.
 
-1. Set up everything as in exercise 1c, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data.dat).
+1. Set up everything as in exercise 1d, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data.dat).
 
 2. As "Model Source" choose "Python Scripting", click "Browse..." and select the provided "fm.py" file.
 
