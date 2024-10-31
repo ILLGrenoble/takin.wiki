@@ -82,3 +82,16 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 
 
 # Exercise 2: Using a custom Python model for a 1d ferromagnetic spin chain
+To demonstrate both *Takin's* plug-in mechanism and linear spin-wave theory, 
+we directly implement a 1d ferromagnetic chain without the Magdyn program.
+For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file "fm.py" (TODO: File and link). 
+The most important (and only mandatory) interface function for *Takin* is "TakinSqw(h, k, l, E)", 
+which receives the (hkl) coordinates (in rlu) and the energy transfer E (in meV) 
+of each random Monte-Carlo neutron events from *Takin*, 
+and returns the dynamical structure factor S(h, k, l, E) for the queried coordinate.
+
+Each parameter in the *Python* script which is global and whose name begins with "g_" is a parameter that can be changed 
+directly from within *Takin* and that can also be defined as a fit parameter. 
+In the convolution dialog, these parameters can be inspected and modified by clicking on the "Parameters..." button.
+
+TODO
