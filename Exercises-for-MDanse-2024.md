@@ -81,4 +81,4 @@ using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
 
 
 
-# Exercise 2: Using a custom Python model for a 1d ferromagnetic chain
+# Exercise 2: Using a custom Python model for a 1d ferromagnetic spin chain
