@@ -34,13 +34,15 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
 
 ## Exercise 1b: Calculating the dispersion
 1. The dispersion relation can be plotted using the "Dispersion" tab on the right-hand side of the window.
-Enter a start and an end (hkl) coordinate as well as the number of points ("Q Count") to plot a specific branch,
-for the 1d spin chain along x choose (000) as start and (100) as end Q coordinate.
+   Enter a start and an end (hkl) coordinate as well as the number of points ("Q Count") to plot a specific branch,
+   for the 1d spin chain along x choose (000) as start and (100) as end Q coordinate.
 
 2. The thickness of the line corresponds to the value of the spin-spin correlation function.
-For the antiferromagnetic chain you should notice that the correlation function diverges at the points
-of the magnetic satellites at (0.5 0 0). You may therefore need to adjust the plotted line thickness 
-using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
+   For the antiferromagnetic chain you should notice that the correlation function diverges at the points
+   of the magnetic satellites at (0.5 0 0). You may therefore need to adjust the plotted line thickness 
+   using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
+   You can also disable the Bose factor to get a clearer picture: Select "Calculation" in the menu and de-select "Use Bose Factor".
+
 
 3. Save the model you have created using "File" -> "Save As...", for example under the name "model.magdyn".
    We will use it for resolution convolution in the next step.
