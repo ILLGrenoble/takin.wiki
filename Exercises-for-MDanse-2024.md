@@ -5,7 +5,7 @@ This tutorial is used for the ILL's MDanse School 2024, it introduces *Magdyn*, 
 
 # Exercise 1: Resolution convolution fitting of a 1d antiferromagnetic spin chain.
 
-## Exercise 1a: Modelling an 1d antiferromagnetic chain
+## Exercise 1a: Modelling a 1d antiferromagnetic chain
 First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin/Magdyn*.
 
 1. Select "Tools" -> "Magnetic Dynamics..." from the main window's menu.
