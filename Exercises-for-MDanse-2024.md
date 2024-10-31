@@ -95,4 +95,8 @@ Each parameter in the *Python* script which is global and whose name begins with
 directly from within *Takin* and that can also be defined as a fit parameter. 
 In the convolution dialog, these parameters can be inspected and modified by clicking on the "Parameters..." button.
 
+1. Set up everything as in exercise 1c, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data.dat).
+
+2. As "Model Source" choose "Python Scripting", click "Browse..." and choose the provided "fm.py" file.
+
 TODO
