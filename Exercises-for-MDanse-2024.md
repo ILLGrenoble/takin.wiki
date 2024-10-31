@@ -16,7 +16,7 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
 3. Next we create the couplings, which will generate the spin chain:
    - Go to the "Couplings" tab and enter an interaction between the site
      and the corresponding one in the next cell using the parameters:  
-     Site 1 = "spin", Site 2 = "spin", Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = Jafm.
+     Site 1 = "spin", Site 2 = "spin" (where "spin" is the name of the site), Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = Jafm.
    - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
      Site 1 = "spin", Site 2 = "spin", Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
 
