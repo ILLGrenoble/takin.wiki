@@ -2,6 +2,10 @@
 
 This tutorial is used for the ILL's MDanse School 2024, it introduces *Magdyn*, *Takin's* magnon calculator.
 
+*Takin* is available via the [ILL's data analysis](https://visa.ill.fr) cluster, 
+or can be installed using one of the binary packages [here](https://www.ill.eu/takin).
+
+
 
 # Exercise 1: Resolution convolution fitting of a 1d antiferromagnetic spin chain.
 
