@@ -21,7 +21,7 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin
      Site 1 = "spin", Site 2 = "spin", Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
 
 4. Since the structure is non-commensurate, enter the following ordering vector:  
-   Oh = 0.5, Ok = 0, Ol = 0.
+   Oh = 0.5, Ok = 0, Ol = 0 and the rotation axis Nh = 0, Nk = 1, Nl = 0.
 
 5. Notice that in step 3, we specified a variable name, "Jafm", for the in the "Exch. J" column instead of a constant.
    This way it can later be used as a parameter for fitting.
