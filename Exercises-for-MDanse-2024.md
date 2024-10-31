@@ -72,3 +72,7 @@ They are not yet correct, so the calculated curve will be off.
    Go back to the model parameters dialog ("Parameters...") and declare "Jafm" a fit variable by setting an "Error" of, e.g., 0.5
    and checking the box "Fit".
    Click "Apply" and "Start Fit". If everything is set up correctly, the fitter should find the correct constant of Jafm = 1.
+
+
+
+# Exercise 2: Using a custom Python model for a 1d ferromagnetic chain
