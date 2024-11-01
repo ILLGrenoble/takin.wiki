@@ -61,7 +61,7 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
 
 3. Create two couplings: One between "up" and "down" with distance ("Cell Δx") 0, 
    the other one between "down" and "up" with a distance of 2. (Why 2? Visualise the structure!)
-   Use the same exchange variable Jafm = 1 as in exercise 1a for both couplings.
+   Use the same exchange variable Jafm = 1 meV as in exercise 1a for both couplings.
 
 4. If everything is set up correctly (also think of lowering the "Max. Weight!"),
    it should give the same dispersion and correlation as before.
@@ -97,11 +97,11 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
    does not correspond to the data. 
    Go back to the model parameters dialog ("Parameters...") and declare "Jafm" a fit variable by setting an "Error" of, e.g., 0.5
    and checking the box "Fit".
-   Click "Apply" and "Start Fit". If everything is set up correctly, the fitter should find the correct constant of Jafm = 1.
+   Click "Apply" and "Start Fit". If everything is set up correctly, the fitter should find the correct constant of Jafm = 1 meV.
 
 9. Fit the "Jafm" parameter for the [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data2.dat) file.
 
-10. Fit the magnon linewidth "sig" for the [data3.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data3.dat) file. Here, the temperature is T = 20 K and Jafm = 1.
+10. Fit the magnon linewidth "sig" for the [data3.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data3.dat) file. Here, the temperature is T = 20 K and Jafm = 1 meV.
 
 
 
@@ -118,12 +118,29 @@ Each parameter in the *Python* script which is global and whose name begins with
 directly from within *Takin* and that can also be defined as a fit parameter. 
 In the convolution dialog, these parameters can be inspected and modified by clicking on the "Parameters..." button.
 
+
+# Exercise 2a: Using a Python Model
 1. Set up everything as in exercise 1d, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data.dat).
 
-2. As "Model Source" choose "Python Scripting", click "Browse..." and select the provided "fm.py" file.
+2. As "Model Source" choose "Python Scripting", click "Browse..." and select the provided 
+   [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py) file.
 
 3. In the parameters dialog ("Parameters...") set the temperature to 50 K and apply the settings.
 
 4. Click "Start Sim." In the "Plot" tab, set the scaling and offset parameters to 30 and 1e-3, respectively.
 
 5. Fit the magnon linewidth by declaring it a fit parameter in the parameters dialog.
+
+
+# Exercise 2b: Modifying a Python Model
+1. Load the second date file, [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data2.dat).
+
+2. Set the temperature to 50 K and the linewidth to 0.45 meV.
+
+3. The exchange constant J is wrong for this data, we want to find the correct one by fitting.
+   This is not yet possible, since J is hard-coded to -1 meV in the Python model.
+   Open "fm.py" in a text editor, add a global variable named "g_J" and set it some default value.
+   Find the place where the exchange constant is used in the source code and replace it with the variable.
+
+4. After reloading the Python model, "g_J" should now appear as open parameter.
+   Find its correct value by fitting.
