@@ -132,7 +132,7 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 5. Fit the magnon linewidth by declaring it a fit parameter in the parameters dialog.
 
 
-# Exercise 2b: Modifying a Python Model
+# Exercise 2b: Modifying the Python Model
 1. Load the second date file, [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data2.dat).
 
 2. Set the temperature to 50 K and the linewidth to 0.45 meV.
