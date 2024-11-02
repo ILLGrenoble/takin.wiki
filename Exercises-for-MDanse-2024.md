@@ -139,7 +139,8 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 
 3. The exchange constant J is wrong for this data, we want to find the correct one by fitting.
    This is not yet possible, since J is hard-coded to -1 meV in the Python model.
-   Open "fm.py" in a text editor, add a global variable named "g_J" and set it some default value.
+   Open [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py)
+   in a text editor, add a global variable named "g_J" and set it some default value.
    Find the place where the exchange constant is used in the source code and replace it with the variable.
 
 4. After reloading the Python model, "g_J" should now appear as open parameter.
