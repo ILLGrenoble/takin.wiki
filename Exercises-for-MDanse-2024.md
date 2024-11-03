@@ -196,7 +196,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - Generate the rest of the couplings by selecting the space group #198 P2_13 in the "Sample" tab
      and clicking "Generate".
 
-4. Plot example dispersions, for example from (-100) to (100).
+4. Plot dispersions branches, for example from (-100) to (100) to verify that the model works.
 
 
 ## References
