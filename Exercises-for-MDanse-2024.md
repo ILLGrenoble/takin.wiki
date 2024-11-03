@@ -151,7 +151,7 @@ In the convolution dialog, these parameters can be inspected and modified by cli
    Find its correct value by fitting.
    In case it does not run, errors are output in the log (*Takin's* main menu -> "Help" -> "Log...").
 
-6. Modify the script so that the analytical formula for an 1d ferromagnetic chain, 2JS * (cos(2πQd) - 1),
+6. Modify the script so that the analytical formula for an 1d ferromagnetic chain, 2JS·(cos(2πQd) - 1),
    is directly used instead of the full linear spin-wave calculation from the function "get_energies".
    To achieve this, replace the call to "get_energies" in the function "TakinDisp" with your own function.
 
