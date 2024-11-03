@@ -159,7 +159,7 @@ In the convolution dialog, these parameters can be inspected and modified by cli
    using either linear spin-wave calculation or the analytical formula directly from within *Takin*.
 
 
-# Exercises 3: Modelling a real system
+# Exercise 3: Modelling a real system
 As an example for modelling complex magnetic structures, we re-create the 
 theoretical model of the compound Cu2OSeO3 given by
 [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
