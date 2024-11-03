@@ -150,3 +150,10 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 5. Back in *Takin*, "g_J" should now appear as open parameter after reloading the Python model.
    Find its correct value by fitting.
    In case it does not run, errors are output in the log (*Takin's* main menu -> "Help" -> "Log...").
+
+6. Modify the script so that the analytical formula for an 1d ferromagnetic chain, 2JS * (cos(2πQd) - 1),
+   is directly used instead of the full linear spin-wave calculation from the function "get_energies".
+   To achieve this, replace the call to "get_energies" in the function "TakinDisp" with your own function.
+
+7. As a bonus, add a global variable named, e.g., "g_switch" to have the possibility to switch between 
+   using either linear spin-wave calculation or the analytical formula directly from within *Takin*.
