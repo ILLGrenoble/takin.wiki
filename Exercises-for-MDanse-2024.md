@@ -107,19 +107,19 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
 
 # Exercise 2: Using a custom Python model for a 1d ferromagnetic spin chain
 To demonstrate both *Takin's* plug-in mechanism and the mathematics of linear spin-wave theory, 
-we directly implement a 1d ferromagnetic chain without the Magdyn program.
+we directly implement a 1d ferromagnetic chain without the *Magdyn* program.
 For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py). 
+
 The most important (and only mandatory) interface function for *Takin* is "TakinSqw(h, k, l, E)", 
 which receives the (hkl) coordinates (in rlu) and the energy transfer E (in meV) 
-of each random Monte-Carlo neutron events from *Takin*, 
-and returns the dynamical structure factor S(h, k, l, E) for the queried coordinate.
+of each random Monte-Carlo neutron event, and returns the dynamical structure factor S(h, k, l, E).
 
-Each parameter in the *Python* script which is global and whose name begins with "g_" is a parameter that can be changed 
-directly from within *Takin* and that can also be defined as a fit parameter. 
+Each parameter in the *Python* script which is global and whose name begins with "g_" is a parameter 
+that can be changed directly from within *Takin* and that can also be defined as a fit parameter. 
 In the convolution dialog, these parameters can be inspected and modified by clicking on the "Parameters..." button.
 
 
-# Exercise 2a: Using a Python Model
+# Exercise 2a: Using the Python Model
 1. Set up everything as in exercise 1d, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data.dat).
 
 2. As "Model Source" choose "Python Scripting", click "Browse..." and select the provided 
@@ -143,5 +143,10 @@ In the convolution dialog, these parameters can be inspected and modified by cli
    in a text editor, add a global variable named "g_J" and set it some default value.
    Find the place where the exchange constant is used in the source code and replace it with the variable.
 
-4. After reloading the Python model, "g_J" should now appear as open parameter.
+4. For easier debugging, scripts can also be run directly from the console.
+   Run [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py),
+   it should plot the dispersion. Change "g_J" to verify that it has the desired effect.
+
+5. Back in *Takin*, "g_J" should now appear as open parameter after reloading the Python model.
    Find its correct value by fitting.
+   In case it does not run, errors are output in the log (*Takin's* main menu -> "Help" -> "Log...").
