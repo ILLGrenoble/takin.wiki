@@ -119,7 +119,7 @@ that can be changed directly from within *Takin* and that can also be defined as
 In the convolution dialog, these parameters can be inspected and modified by clicking on the "Parameters..." button.
 
 
-# Exercise 2a: Using the Python Model
+## Exercise 2a: Using the Python Model
 1. Set up everything as in exercise 1d, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data.dat).
 
 2. As "Model Source" choose "Python Scripting", click "Browse..." and select the provided 
@@ -132,7 +132,7 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 5. Fit the magnon linewidth by declaring it a fit parameter in the parameters dialog.
 
 
-# Exercise 2b: Modifying the Python Model
+## Exercise 2b: Modifying the Python Model
 1. Load the second date file, [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data2.dat).
 
 2. Set the temperature to 50 K and the linewidth to 0.45 meV.
