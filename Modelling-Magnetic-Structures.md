@@ -47,7 +47,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - In *Takin's* main window select "Tools" -> "Magnetic Dynamics".
    - In the *Magnetic Dynamics* tool select the "Sites" tab and enter a site
      with the coordinates (0, 0, 0), and |S| = 1.
-   - To generate the other sites, enter the space group #198 P2_13 and click "Generate".
+   - To generate the other sites, enter the space group #198 P2_13 in the "Sample" tab and click "Generate".
 
 2. Before creating the couplings, it is useful to define a few variables:
    - First, go to the "Variables" tab to enter the coupling constants from table 1
@@ -73,7 +73,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
      and (0.5 0 0.5) using the J1 and D1 constants.
    - Next, enter another interaction between the site at (0 0 0)
      and (0.5 0 0.5) using the J2 and D2 constants.
-   - Generate the rest of the couplings by selecting the space group #198 P2_13
+   - Generate the rest of the couplings by selecting the space group #198 P2_13 in the "Sample" tab
      and clicking "Generate".
 
 ### Optional: Python Scripting
