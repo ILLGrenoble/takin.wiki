@@ -196,7 +196,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - Generate the symmetry-equivalent couplings by clicking "Generate".
      This will again use the space group #198 P2_13 selected in the "Sample" tab
 
-4. Plot dispersions branches, for example from (-100) to (100) to verify that the model works.
+4. Plot dispersion branches, for example from (-100) to (100) to verify that the model works.
 
 
 ## References
