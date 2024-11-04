@@ -108,7 +108,9 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
 # Exercise 2: Using a custom Python model for a 1d ferromagnetic spin chain
 To demonstrate both *Takin's* plug-in mechanism and the mathematics of linear spin-wave theory, 
 we directly implement a 1d ferromagnetic chain without the *Magdyn* program.
-For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py). 
+For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py).
+(Further info, for the interested: A fully general, but still minimal *Python* implementation 
+of linear spin-wave theory can be found in [this file](https://github.com/ILLGrenoble/takin/blob/master/mag-core/tools_py/magdyn/tests/lswt.py).)
 
 The most important (and only mandatory) interface function for *Takin* is "TakinSqw(h, k, l, E)", 
 which receives the (hkl) coordinates (in rlu) and the energy transfer E (in meV) 
