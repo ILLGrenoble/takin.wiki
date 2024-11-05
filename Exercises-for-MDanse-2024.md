@@ -203,3 +203,14 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
 
 ## References
 (Luo 2020) [Y. Luo, _et al._, Phys. Rev. B **101**, 144411 (2020), DOI: 10.1103/PhysRevB.101.144411](https://doi.org/10.1103/PhysRevB.101.144411).
+
+
+# Exercise 4: Helix
+In this exercise we will model a helical spin structure as another example of an incommensurate system besides the antiferromagnetic chain.
+With the helix we can also see one of the limits of linear spin-wave calculations.
+
+1. Start by defining a commensurate spin chain with a ferromagnetic coupling.
+2. Make it incommensurate by defining a small ordering vector and its rotation axis.
+3. To shift the spectrum in energy, add a small single-ion anisotropy along the initial spin direction.
+4. Plot the spectrum along the helix axis (i.e. the rotation axis you defined) and perpendicular to it.
+   One of them is not correct within linear spin-wave theory.
