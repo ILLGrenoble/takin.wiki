@@ -174,7 +174,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - In the *Takin/Magdyn* select the "Sites" tab and enter a site
      with the coordinates (0, 0, 0), and |S| = 1.
    - To generate the other symmetry-equivalent sites, 
-     enter the space group #198 P2_13 in the "Sample" tab and click "Generate".
+     enter the space group #198 $P2_13$ in the "Sample" tab and click "Generate".
 
 2. Before creating the couplings, it is useful to define a few variables:
    - Go to the "Variables" tab to enter the coupling constants from table 1
@@ -196,7 +196,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - Next, enter another interaction between the site at (0 0 0)
      and (0.5 0 0.5) using the J2 and D2 constants.
    - Generate the symmetry-equivalent couplings by clicking "Generate".
-     This will again use the space group #198 P2_13 selected in the "Sample" tab
+     This will again use the space group #198 $P2_13$ selected in the "Sample" tab
 
 4. Plot a dispersion branch, for example from (-100) to (100), to verify that the model works.
 
