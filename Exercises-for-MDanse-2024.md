@@ -210,7 +210,7 @@ In this exercise we will model a helical spin structure as another example of an
 With the helix we can also see one of the limits of linear spin-wave calculations.
 
 1. Start by defining a commensurate spin chain with a ferromagnetic coupling.
-2. Make it incommensurate by defining a small ordering vector and its rotation axis.
+2. Make it incommensurate by defining a small ordering vector and its rotation axis along the helix axis (perpendicular to the spin directions).
 3. To shift the spectrum in energy, add a small single-ion anisotropy along the initial spin direction.
 4. Plot the spectrum along the helix axis (i.e. the rotation axis you defined) and perpendicular to it.
    One of them is not correct within linear spin-wave theory.
