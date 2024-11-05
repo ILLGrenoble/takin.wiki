@@ -213,4 +213,4 @@ With the helix we can also see one of the limits of linear spin-wave calculation
 2. Make it incommensurate by defining a small ordering vector and its rotation axis along the helix axis (perpendicular to the spin directions).
 3. To shift the spectrum in energy, add a small single-ion anisotropy along the initial spin direction.
 4. Plot the spectrum along the helix axis (i.e. the rotation axis you defined) and perpendicular to it.
-   One of them is not correct within linear spin-wave theory.
+   One of the spectra would have strong Umklapp scattering in a real system and is not correct within linear spin-wave theory.
