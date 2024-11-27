@@ -184,6 +184,9 @@ fitter
     ; using the initial values?
     do_fit        1
 
+    ; number of parallel threads, 0 means no threading
+    num_threads   0
+
     ; which minimiser to use?
     minimiser     "simplex"    ; "simplex" or "migrad"
 
