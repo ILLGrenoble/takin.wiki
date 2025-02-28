@@ -8,9 +8,13 @@ The magnon code consists of the following sub-modules:
 - The code for the resolution plug-in module is in the folder [magnon-plugin](https://github.com/ILLGrenoble/takin/tree/master/magnon-plugin).
 
 
-## Compiling the Magnetic Dynamics GUI as Stand-Alone Program
+## Preliminary Steps
 - After having cloned the source repository (see [Compiling Takin](Compiling)), go to *Takin*'s directory: `cd takin`.
-- Download the *Magpie* libraries: `../setup/externals/setup_modules.sh`.
+- Download the *Magpie* libraries: `./setup/externals/setup_modules.sh`.
+
+
+## Compiling the Magnetic Dynamics GUI as Stand-Alone Program
+- Follow the Preliminary Steps above.
 - Go to the GUI's directory: `cd magpie/tools/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the binary: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
@@ -18,7 +22,8 @@ The magnon code consists of the following sub-modules:
 
 
 ## Compiling the Magnetic Dynamics Plug-In Module
-- After having cloned the source repository (see [Compiling Takin](Compiling)), go to the plugin's directory: `cd takin/magnon-plugin`.
+- Follow the Preliminary Steps above.
+- Go to the plugin's directory: `cd takin/magnon-plugin`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the plugin: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
 - Create *Takin's* plugin directory if needed: `mkdir -p ~/.takin/plugins`.
@@ -28,7 +33,8 @@ The magnon code consists of the following sub-modules:
 
 
 ## Compiling the Magnetic Dynamics Python Package
-- After having cloned the source repository (see [Compiling Takin](Compiling)), go to the module's directory: `cd takin/magpie/tools_py/magdyn/`.
+- Follow the Preliminary Steps above.
+- Go to the module's directory: `cd takin/magpie/tools_py/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
 - Install the *Python* package: `sudo make install`.
