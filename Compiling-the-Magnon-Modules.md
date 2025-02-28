@@ -14,7 +14,7 @@ The magnon code consists of the following sub-modules:
 
 
 ## Compiling the Magnetic Dynamics GUI as Stand-Alone Program
-- Follow the Preliminary Steps above.
+- Follow the preliminary steps above.
 - Go to the GUI's directory: `cd magpie/tools/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the binary: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
@@ -22,7 +22,7 @@ The magnon code consists of the following sub-modules:
 
 
 ## Compiling the Magnetic Dynamics Plug-In Module
-- Follow the Preliminary Steps above.
+- Follow the preliminary steps above.
 - Go to the plugin's directory: `cd takin/magnon-plugin`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the plugin: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
@@ -33,7 +33,7 @@ The magnon code consists of the following sub-modules:
 
 
 ## Compiling the Magnetic Dynamics Python Package
-- Follow the Preliminary Steps above.
+- Follow the preliminary steps above.
 - Go to the module's directory: `cd takin/magpie/tools_py/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
