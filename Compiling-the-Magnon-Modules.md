@@ -18,7 +18,7 @@ The magnon code consists of the following sub-modules:
 - Go to the GUI's directory: `cd magpie/tools/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the binary: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
-- The stand-alone program can be launched via `./takin_magdyn`.
+- The stand-alone program can be launched via `./magpie`.
 
 
 ## Compiling the Magnetic Dynamics Plug-In Module
