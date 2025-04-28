@@ -38,8 +38,8 @@ input
     ;scan_file_1     "./my_measurement_1.dat"
     ; ...
     ; model parameters (see below) can be overriden for individual scan files
-    ;sqw_set_params_0 "g_my_param = 123.4"
-    ;sqw_set_params_1 "g_my_param = 543.2"
+    ;sqw_set_params_0 "g_my_param = 123.4; scale = 1e-6; offs = 1e-5"
+    ;sqw_set_params_1 "g_my_param = 543.2; scale = 2e-6; offs = 1e-5"
     ; ...
     ; the instrument (see below) can also be overriden for individual scan files
     ;instrument_file_0 "./my_instrument_a.taz"
