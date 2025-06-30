@@ -6,7 +6,7 @@ resolution convolution module.
 
 ## Setup
 
-All demos for using the resolution convolution with the magnon calculator can be found [in the directory "data/demos/" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos/). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
+All demos for using the resolution convolution with the magnon calculator can be found [in the directory "demos/" of the repository](https://github.com/ILLGrenoble/takin/tree/master/demos/). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it. 
 
 At the moment, two resolution convolution demos are available, a simple antiferromagnetic chain (directory "magnon_afm") and the magnons of Cu2OSeO3 (directory "magnon_Cu2OSeO3").
 A tutorial on how to generate these input model files is available [here](Modelling-Magnetic-Structures).
@@ -33,7 +33,7 @@ Please follow these steps to run the demo magnon resolution convolution simulati
 
 For advanced use cases, the magnon convolution simulation can also be run via the command line using these commands:
 ```
-cd data/demos/magnon
+cd demos/magnon
 takin.sh --convosim magnon_convolution.taz
 ```
 The output of the simulation is written to the file "out.dat", which contains the (hkl) and E coordinates of the simulated neutrons together with the convoluted dynamical structure factor S(Q, E) in a column-based format. The results can, for example, be plotted using: 

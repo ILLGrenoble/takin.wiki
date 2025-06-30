@@ -76,7 +76,7 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
    This file contains all the parameters of the neutron-optical components needed for resolution calculation.
    Make sure that both the monochromator and the analyser are not focusing by setting "M. Focus" and "A. Focus" both to "Flat".
 
-3. Tick the check box left to "Measurement" and click "..." to choose the provided data file, [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data.dat).
+3. Tick the check box left to "Measurement" and click "..." to choose the provided data file, [data.dat](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut1_afm/data.dat).
    Apart from the scan data, the headers of the data file also contains sample information which is needed to transform
    between the lab and crystal coordinates systems.
 
@@ -99,16 +99,16 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
    and checking the box "Fit".
    Click "Apply" and "Start Fit". If everything is set up correctly, the fitter should find the correct constant of Jafm = 1 meV.
 
-9. Fit the "Jafm" parameter for the [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data2.dat) file.
+9. Fit the "Jafm" parameter for the [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut1_afm/data2.dat) file.
 
-10. Fit the magnon linewidth "sig" for the [data3.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut1_afm/data3.dat) file. Here, the temperature is T = 20 K and Jafm = 1 meV.
+10. Fit the magnon linewidth "sig" for the [data3.dat](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut1_afm/data3.dat) file. Here, the temperature is T = 20 K and Jafm = 1 meV.
 
 
 
 # Exercise 2: Using a custom Python model for a 1d ferromagnetic spin chain
 To demonstrate both *Takin's* plug-in mechanism and the mathematics of linear spin-wave theory, 
 we directly implement a 1d ferromagnetic chain without the *Magdyn* program.
-For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py).
+For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file [fm.py](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/fm.py).
 (Further info, for the interested: A fully general, but still minimal *Python* implementation 
 of linear spin-wave theory can be found in [this file](https://github.com/ILLGrenoble/takin/blob/master/mag-core/tools_py/magdyn/tests/lswt.py).)
 
@@ -122,10 +122,10 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 
 
 ## Exercise 2a: Using the Python Model
-1. Set up everything as in exercise 1d, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data.dat).
+1. Set up everything as in exercise 1d, steps 1-3, using the same instrument file, but this data file instead: [data.dat](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/data.dat).
 
 2. As "Model Source" choose "Python Scripting", click "Browse..." and select the provided 
-   [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py) file.
+   [fm.py](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/fm.py) file.
 
 3. In the parameters dialog ("Parameters...") set the temperature to 50 K and apply the settings.
 
@@ -135,18 +135,18 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 
 
 ## Exercise 2b: Modifying the Python Model
-1. Load the second date file, [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/data2.dat).
+1. Load the second date file, [data2.dat](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/data2.dat).
 
 2. Set the temperature to 50 K and the linewidth to 0.45 meV.
 
 3. The exchange constant J is wrong for this data, we want to find the correct one by fitting.
    This is not yet possible, since J is hard-coded to -1 meV in the Python model.
-   Open [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py)
+   Open [fm.py](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/fm.py)
    in a text editor, add a global variable named "g_J" and set it some default value.
    Find the place where the exchange constant is used in the source code and replace it with the variable.
 
 4. For easier debugging, scripts can also be run directly from the console.
-   Run [fm.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/mdanse_school_tut2_fm/fm.py),
+   Run [fm.py](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/fm.py),
    it should plot the dispersion. Change "g_J" to verify that it has the desired effect.
 
 5. Back in *Takin*, "g_J" should now appear as open parameter after reloading the Python model.

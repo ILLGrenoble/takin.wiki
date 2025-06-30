@@ -3,8 +3,8 @@
 This tutorial introduces *Takin's* magnon calculator.
 
 The final model files that are created here can be found under
-- [data/demos/magnon_afm/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_afm/model.magdyn) and 
-- [data/demos/magnon_Cu2OSeO3/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/model.magdyn).
+- [demos/magnon_afm/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_afm/model.magdyn) and 
+- [demos/magnon_Cu2OSeO3/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/model.magdyn).
 
 
 ## Creating a Simple Model
@@ -31,7 +31,7 @@ we create a simple one-dimensional antiferromagnetic spin chain.
 ### Optional: Python Scripting
 Instead of using the graphical user-interface, the same model can also be created via a *Python* 
 scripting interface. A full example script can be found in the file 
-[data/demos/magnon_afm/calc.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_afm/calc.py).
+[demos/magnon_afm/calc.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_afm/calc.py).
 
 
 ## Creating a Complex Model
@@ -78,9 +78,9 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
 
 ### Optional: Python Scripting
 Alternatively, an example *Python* script performing the same steps automatically can be found in the files
-- [data/demos/magnon_Cu2OSeO3/create_model.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/create_model.py),
-- [data/demos/magnon_Cu2OSeO3/load_model.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/load_model.py), and
-- [data/demos/magnon_Cu2OSeO3/calc_dispersion.py](https://github.com/ILLGrenoble/takin/blob/master/data/demos/magnon_Cu2OSeO3/calc_dispersion.py),
+- [demos/magnon_Cu2OSeO3/create_model.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/create_model.py),
+- [demos/magnon_Cu2OSeO3/load_model.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/load_model.py), and
+- [demos/magnon_Cu2OSeO3/calc_dispersion.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/calc_dispersion.py),
 
 where the first script demonstrates the generation of the magnetic structure,
 and the second one shows how to load and use an already saved structure.

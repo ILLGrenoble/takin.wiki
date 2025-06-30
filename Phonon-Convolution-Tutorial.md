@@ -1,14 +1,14 @@
 [Back to Contents](Home).
 
 ## Setup
-All demos for the phonon resolution convolution can be found [in the directory "data/demos/phonon" of the repository](https://github.com/ILLGrenoble/takin/tree/master/data/demos/phonon). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it.
+All demos for the phonon resolution convolution can be found [in the directory "demos/phonon" of the repository](https://github.com/ILLGrenoble/takin/tree/master/demos/phonon). To use the demos, please download the archive from [here](https://codeload.github.com/ILLGrenoble/takin/zip/refs/heads/master) and unpack it.
 
 
 ## Running the Phonon Simulation
 
 (1) Open the [convolution dialog](Resolution-Convolution) using "Resolution" -> "Convolution..." in *Takin's* main menu.
 
-(2) Select "File" -> "Open..." in the convolution dialog's menu and navigate to the folder where you downloaded and extracted the data archive (see above). Go to the sub-folder "data/demos/phonon" and open the file "phonon_simple_py.taz".
+(2) Select "File" -> "Open..." in the convolution dialog's menu and navigate to the folder where you downloaded and extracted the data archive (see above). Go to the sub-folder "demos/phonon" and open the file "phonon_simple_py.taz".
 
 (3) Click the "Start Sim." button to calculate a resolution-convolution simulation.
 
