@@ -1,6 +1,6 @@
 [Back to Contents](Home).
 
-This tutorial is used for the ILL's *MDanse School 2024*, it introduces *Magdyn*, *Takin's* magnon calculator.
+This tutorial is used for the ILL's *MDanse School 2024*, it introduces *Magpie*, *Takin's* magnon calculator.
 
 *Takin* is available via the [ILL's data analysis cluster](https://visa.ill.fr), 
 or can be installed using one of the binary packages [here](https://www.ill.eu/takin).
@@ -10,9 +10,9 @@ or can be installed using one of the binary packages [here](https://www.ill.eu/t
 # Exercise 1: Resolution convolution fitting of a 1d antiferromagnetic spin chain.
 
 ## Exercise 1a: Modelling a 1d antiferromagnetic chain
-First, we create a simple one-dimensional antiferromagnetic spin chain in *Takin/Magdyn*.
+First, we create a simple one-dimensional antiferromagnetic spin chain in *Magpie*.
 
-1. Select "Tools" -> "Magnetic Dynamics..." from the main window's menu.
+1. Select "Tools" -> "Magnetic Dynamics [Magpie]..." from the main window's menu.
 
 2. In the first step, one magnetic site is placed: Select the "Sites" tab 
    and enter an a site with the coordinates (0, 0, 0), and |S| = 1 and the name "spin" (for example).
@@ -107,7 +107,7 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
 
 # Exercise 2: Using a custom Python model for a 1d ferromagnetic spin chain
 To demonstrate both *Takin's* plug-in mechanism and the mathematics of linear spin-wave theory, 
-we directly implement a 1d ferromagnetic chain without the *Magdyn* program.
+we directly implement a 1d ferromagnetic chain without the *Magpie* program.
 For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file [fm.py](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/fm.py).
 (Further info, for the interested: A fully general, but still minimal *Python* implementation 
 of linear spin-wave theory can be found in [this file](https://github.com/ILLGrenoble/magpie/blob/main/tools_py/magdyn/tests/lswt.py).)
@@ -171,7 +171,7 @@ The 16 copper atoms in the unit cell of Cu2OSeO3 form four effective tetrahedral
 as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411).
 
 1. In the first step, the spin-1 sites are created using these steps:
-   - In the *Takin/Magdyn* select the "Sites" tab and enter a site
+   - In the *Magpie* select the "Sites" tab and enter a site
      with the coordinates (0, 0, 0), and |S| = 1.
    - To generate the other symmetry-equivalent sites, 
      enter the space group #198 $P2_13$ in the "Sample" tab and click "Generate".
