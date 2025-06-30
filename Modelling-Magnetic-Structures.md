@@ -1,6 +1,6 @@
 [Back to Contents](Home).
 
-This tutorial introduces *Takin's* magnon calculator.
+This tutorial introduces *Takin's* magnon calculator, *Magpie*.
 
 The final model files that are created here can be found under
 - [demos/magnon_afm/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_afm/model.magdyn) and 
