@@ -12,8 +12,8 @@ To demonstrate the basic functionality of the magnon calculator,
 we create a simple one-dimensional antiferromagnetic spin chain.
 
 1. In the first step, one magnetic site is placed:
-   - In *Takin's* main window select "Tools" -> "Magnetic Dynamics".
-   - In the *Magnetic Dynamics* tool select the "Sites" tab and enter an a site
+   - In *Takin's* main window select "Tools" -> "Magnetic Dynamics [Magpie]...".
+   - In the *Magpie* tool select the "Sites" tab and enter an a site
      with the coordinates (0, 0, 0), and |S| = 1 and a name for the site, for example "spin".
 
 2. Next we create the couplings, which will generate the spin chain:
@@ -44,8 +44,8 @@ The 16 copper atoms in the unit cell form four effective tetrahedral clusters wi
 as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411).
 
 1. In the first step, the spin sites are created using these steps:
-   - In *Takin's* main window select "Tools" -> "Magnetic Dynamics".
-   - In the *Magnetic Dynamics* tool select the "Sites" tab and enter a site
+   - In *Takin's* main window select "Tools" -> "Magnetic Dynamics [Magpie]...".
+   - In the *Magpie* tool select the "Sites" tab and enter a site
      with the coordinates (0, 0, 0), and |S| = 1.
    - To generate the symmetry-equivalent sites, enter the space group #198 P2_13 in the "Sample" tab and click "Generate".
 
