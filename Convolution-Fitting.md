@@ -21,8 +21,6 @@ If a simulation has already been set up [in the "Convolution" dialog](Resolution
 The fitter is called on the command line by: "takin --convofit my_fit.job". The input job file "my_fit.job" in this example has the structure given below.
 These files can also be generated using [the "Convolution" dialog](Resolution-Convolution) by selecting "File" -> "Export to Convofit...".
 
-Calling "./takin.sh --convofit --help" shows its options.
-
 ```
 ; convofit sample job file
 
