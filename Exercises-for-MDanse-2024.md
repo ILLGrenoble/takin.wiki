@@ -110,7 +110,7 @@ To demonstrate both *Takin's* plug-in mechanism and the mathematics of linear sp
 we directly implement a 1d ferromagnetic chain without the *Magpie* program.
 For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file [fm.py](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/fm.py).
 (Further info, for the interested: A fully general, but still minimal *Python* implementation 
-of linear spin-wave theory can be found in [this file](https://github.com/ILLGrenoble/magpie/blob/main/tools_py/magdyn/tests/lswt.py).)
+of linear spin-wave theory can be found in [this file](https://github.com/ILLGrenoble/takin-pytools/blob/main/calculation/lswt.py).)
 
 The most important (and only mandatory) interface function for *Takin* is "TakinSqw(h, k, l, E)", 
 which receives the (hkl) coordinates (in rlu) and the energy transfer E (in meV) 
