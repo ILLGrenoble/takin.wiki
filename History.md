@@ -2,7 +2,7 @@
 
 ## History of Former Repositories
 
-These are the former (and internal) repositories that have been used for the development of *Takin*:
+These are the former repositories that have been used for the development of *Takin*:
  - *Takin's* old internal development repository group can be found [here](https://code.ill.fr/scientific-software/takin).
  - The old version 2 repository used for private development can be found [here](https://github.com/t-weber/takin2).
  - The old version 1 repository used for private development can be found [here](https://github.com/t-weber/takin).
