@@ -156,7 +156,7 @@ montecarlo
 	; option to keep the random seed for MC neutron generation
 	; 0: generate fully random neutrons
 	; 1: keep the same random seed after each parameter change for more stability
-	; 2: keep the same random seed before each MC neutron generation stability in multi-threading
+	; 2: keep the same random seed before each MC neutron generation for stability in multi-threading
 	recycle_neutrons 2
 }
 
