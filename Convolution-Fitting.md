@@ -167,9 +167,6 @@ resolution
     ; which algorithm to use?
     algorithm    "eck"    ; "cn", "pop", "eck", or "vio"
 
-    ; include the "resolution volume" prefactor?
-    use_r0       1
-
     ; use optimum vertical/horizontal monochromator/analyser focusing?
     focus_mono_v 1
     focus_mono_h 0
