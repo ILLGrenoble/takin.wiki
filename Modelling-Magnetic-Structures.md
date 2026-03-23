@@ -13,11 +13,11 @@ we create a simple one-dimensional antiferromagnetic spin chain.
 
 1. In the first step, one magnetic site is placed:
    - In *Takin's* main window select "Tools" -> "Magnetic Dynamics [Magpie]...".
-   - In the *Magpie* tool select the "Sites" tab and enter an a site
+   - In the *Magpie* tool select the "Structure" -> "Sites" tab and enter an a site
      with the coordinates (0, 0, 0), and |S| = 1 and a name for the site, for example "spin".
 
 2. Next we create the couplings, which will generate the spin chain:
-   - Go to the "Couplings" tab and enter an interaction between the site
+   - Go to the "Structure" -> "Couplings" tab and enter an interaction between the site
      and the corresponding one in the next cell using the parameters:  
      Site 1 = "spin", Site 2 = "spin" (where "spin" is the name of the site that was chosen above), Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = 0.5.
    - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
@@ -45,12 +45,12 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
 
 1. In the first step, the spin sites are created using these steps:
    - In *Takin's* main window select "Tools" -> "Magnetic Dynamics [Magpie]...".
-   - In the *Magpie* tool select the "Sites" tab and enter a site
+   - In the *Magpie* tool select the "Structure" -> "Sites" tab and enter a site
      with the coordinates (0, 0, 0), and |S| = 1.
-   - To generate the symmetry-equivalent sites, enter the space group #198 P2_13 in the "Sample" tab and click "Generate".
+   - To generate the symmetry-equivalent sites, enter the space group #198 P2_13 in the "Structure" -> "Crystal" tab and click the "Generate" next to the "Create Symmetry-Equivalent Sites" label in the "Sites" tab.
 
 2. Before creating the couplings, it is useful to define a few variables:
-   - First, go to the "Variables" tab to enter the coupling constants from table 1
+   - First, go to the "Structure" -> "Variables" tab to enter the coupling constants from table 1
      in [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
      (Note that our order of the DMI vector components is changed with respect
      to the paper because of our choice of the reference couplings in the next step.):
@@ -64,16 +64,16 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - It is useful to define variables here, because this way they can be
      used as parameters in a resolution-convolution fit.
      If this flexibility is not needed, hard-coding the constants in the
-     "Couplings" tab works just as well.
+     "Structure" -> "Couplings" tab works just as well.
 
 3. Finally, we model the couplings between the sites using the following steps:
-   - Go to the "Couplings" tab to generate the interactions between the spin
+   - Go to the "Structure" -> "Couplings" tab to generate the interactions between the spin
      sites that are shown in figure 1 (d) of the paper [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411).
    - Enter, for example, an interaction between the site at (0 0.5 0.5)
      and (0.5 0 0.5) using the J1 and D1 constants.
    - Next, enter another interaction between the site at (0 0 0)
      and (0.5 0 0.5) using the J2 and D2 constants.
-   - Generate the symmetry-equivalent couplings by clicking "Generate".
+   - Generate the symmetry-equivalent couplings by clicking the "Generate" button next to the "Create Symmetry-Equivalent Couplings" label.
      This uses the space group #198 P2_13 selected in the "Sample" tab.
 
 ### Optional: Python Scripting
@@ -96,7 +96,7 @@ It can be adjusted using the "Weight Scale", "Min. Weight" and "Max. Weight" fie
 The Hamiltonian as well as the spin-spin correlation matrices of individual Q points of 
 the spectrum can be calculated under the "Hamiltonian" tab.
 
-The "Coordinates" tab allows to save start and end (hkl) coordinates to quickly plot 
+The "Reciprocal Sapce" -> "Coordinates" tab allows to save start and end (hkl) coordinates to quickly plot 
 pre-defined dispersion branches.
 
 
