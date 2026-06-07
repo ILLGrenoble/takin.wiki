@@ -96,7 +96,7 @@ It can be adjusted using the "Weight Scale", "Min. Weight" and "Max. Weight" fie
 The Hamiltonian as well as the spin-spin correlation matrices of individual Q points of 
 the spectrum can be calculated under the "Hamiltonian" tab.
 
-The "Reciprocal Sapce" -> "Coordinates" tab allows to save start and end (hkl) coordinates to quickly plot 
+The "Reciprocal Space" -> "Coordinates" tab allows to save start and end (hkl) coordinates to quickly plot 
 pre-defined dispersion branches.
 
 
