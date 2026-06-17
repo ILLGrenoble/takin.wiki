@@ -60,3 +60,5 @@ They follow the basic format that is given below:
    1   1   0    9.33      0      1.00     1e4       1e2
    1   1   0   10.00      0      1.00     1e4       1e2
 ```
+
+The "col_ctr_err" and "col_mon_err" columns are optional.
