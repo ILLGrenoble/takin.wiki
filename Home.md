@@ -4,6 +4,9 @@ Welcome to the *Takin* documentation!
 
 *Takin* is a software package for inelastic neutron scattering which features a full GUI, but can also be used as a library. It can be employed for [lattice and scattering plane visualisation](Basic-Usage), triple-axis and time-of-flight spectrometer [resolution calculation](Resolution-Calculation), planning of measurements using a live [convolution preview](Resolution-Convolution), and [convolution fitting](Convolution-Fitting).
 
+Additional documentation for the magnon calculation software that *Takin* uses can be found in the [Magpie Wiki](https://github.com/ILLGrenoble/magpie/wiki).
+
+
 ## Contents
 1. Setup
    - [Installing Takin](Installing)
