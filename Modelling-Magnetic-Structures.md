@@ -57,7 +57,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
      |Variable | Value    |  |Variable | Value    |
      |---------|----------|--|---------|----------|
      |J1       | -0.58    |  |J2       | -0.93    |
-     |D1x      | 0.15     |  |D2x      | 0.16     |
+     |D1x      | -0.15    |  |D2x      | 0.16     |
      |D1y      | -0.24    |  |D2y      | 0.1      |
      |D1z      | -0.05    |  |D2z      | 0.36     |
 
