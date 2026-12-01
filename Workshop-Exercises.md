@@ -1,7 +1,8 @@
 [Back to Contents](Home).
 
-This tutorial was used for the ILL's *MDanse School 2024* in Grenoble, France 
-and for the *Takin Workshop 2026* in Garching, Germany.
+This tutorial was used
+  - for the ILL's *MDanse School 2024* in Grenoble, France, and
+  - for the *Takin Workshop 2026* in Garching, Germany.
 
 *Takin* is available via the [ILL's data analysis cluster](https://visa.ill.fr), 
 or can be installed using one of the binary packages [here](https://www.ill.eu/takin).
