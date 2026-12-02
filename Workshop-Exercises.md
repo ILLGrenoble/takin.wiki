@@ -164,12 +164,12 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 
 
 
-# Exercise 3: Modelling a real system
+# Exercise 3: Altermagnet
 As an example for modelling complex magnetic structures, we re-create the 
-theoretical model of the altermagnet given by
+theoretical linear spin-wave model of altermagnetice MnTe given by
 [(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702)
-in this exercise, calculate its dynamics and perform the convolution 
-to compare with [measured data](https://doi.org/10.1103/g8sv-69pb).
+in this exercise, calculate its dynamics and perform a resolution convolution 
+to compare with [recently measured IN8 data](https://doi.org/10.1103/g8sv-69pb).
 
 1. Open *Magpie* ("Tools" -> "Magnetic Dynamics [Magpie]..." ) and create the magnetic model following the tutorial 
 in the [Magpie Wiki](https://github.com/ILLGrenoble/magpie/wiki/Generating-Magnetic-Couplings).
@@ -203,7 +203,7 @@ Save it under the name "model.magpie".
 
 
 
-# Exercise 4: Modelling a real system II
+# Exercise 4: Magnons in a Chiral Magnet
 As another example for modelling complex magnetic structures, we re-create the 
 theoretical model of the compound Cu2OSeO3 given by
 [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
