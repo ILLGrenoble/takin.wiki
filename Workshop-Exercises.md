@@ -82,7 +82,7 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
    Apart from the scan data, the headers of the data file also contains sample information which is needed to transform
    between the lab and crystal coordinates systems.
 
-4. Select "Magnetic Dynamics" in the field "Model Source". 
+4. Select "Magnetic Dynamics [Magpie]" in the field "Model Source". 
    Click "Browse..." and select the model file that you created in exercise 1b, e.g. "model.magdyn".
 
 5. You can change model parameters by clicking on "Parameters...". 
@@ -163,6 +163,7 @@ In the convolution dialog, these parameters can be inspected and modified by cli
    using either linear spin-wave calculation or the analytical formula directly from within *Takin*.
 
 
+
 # Exercise 3: Modelling a real system
 As an example for modelling complex magnetic structures, we re-create the 
 theoretical model of the altermagnet given by
@@ -170,13 +171,36 @@ theoretical model of the altermagnet given by
 in this exercise, calculate its dynamics and perform the convolution 
 to compare with [measured data](https://doi.org/10.1103/g8sv-69pb).
 
-1. Create the magnetic model following the tutorial in the [Magpie Wiki](https://github.com/ILLGrenoble/magpie/wiki/Generating-Magnetic-Couplings).
+1. Open *Magpie* ("Tools" -> "Magnetic Dynamics [Magpie]..." ) and create the magnetic model following the tutorial 
+in the [Magpie Wiki](https://github.com/ILLGrenoble/magpie/wiki/Generating-Magnetic-Couplings).
+Save it under the name "model.magpie".
+
 2. For setting up the resolution convolution get the scan data file provided [here](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_MnTe/scan.dat) and this [instrument file](https://github.com/ILLGrenoble/takin/blob/master/data/instruments/in8_cu200_pg002.taz).
+
+3. Open the convolution simulator/fitter using "Resolution" -> "Convolution..." in *Takin's* main menu.
+
+4. Click "..." next to the field "Resolution File" and select the instrument file downloaded above.
+
+5. Tick the check box left to "Measurement" and click "..." to choose the data file downloaded above.
+
+6. Select "Magnetic Dynamics [Magpie]" in the field "Model Source". 
+   Click "Browse..." and select the model file that you created in step 1, e.g. "model.magdyn".
+
+7. Change model parameters by clicking on "Parameters...". 
+   Choose a linewidth "sigma" of 0.5 meV and a temperature "T" of 10 K and click "Apply".
+
+8. Click on "Start Sim." to simulate a resolution convolution using the current parameters.
+   They are not yet correct, so the calculated curve will be off.
+
+9. In the "Plot" tab choose a "scale" of 0.011, an "offset" of 0.017, and a slope of -0.028.
+   The offset and the slope model the instrumental background, 
+   the scaling parameter scales the correlation function.
 
 ## References
 (Liu 2024) [Z. Liu, _et al._, Phys. Rev. Lett. **133**, 156702 (2024), DOI: 10.1103/PhysRevLett.133.156702](https://doi.org/10.1103/PhysRevLett.133.156702).
 
 (Weber 2026) [T. Weber, _et al._, Phys. Rev. B. (accepted, 2026), DOI: 10.1103/g8sv-69pb](https://doi.org/10.1103/g8sv-69pb).
+
 
 
 # Exercise 4: Modelling a real system II
