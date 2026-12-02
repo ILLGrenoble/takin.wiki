@@ -203,7 +203,7 @@ Save it under the name "model.magpie".
 
 
 
-# Exercise 4: Magnons in a Chiral Magnet
+# Exercise 4: Chiral Magnet
 As another example for modelling complex magnetic structures, we re-create the 
 theoretical model of the compound Cu2OSeO3 given by
 [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
