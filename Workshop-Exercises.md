@@ -165,6 +165,22 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 
 # Exercise 3: Modelling a real system
 As an example for modelling complex magnetic structures, we re-create the 
+theoretical model of the altermagnet given by
+[(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702)
+in this exercise, calculate its dynamics and perform the convolution 
+to compare with [measured data](https://doi.org/10.1103/g8sv-69pb).
+
+1. Create the magnetic model following the tutorial in the [Magpie Wiki](https://github.com/ILLGrenoble/magpie/wiki/Generating-Magnetic-Couplings).
+2. For setting up the resolution convolution get the scan data file provided [here](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_MnTe/scan.dat) and this [instrument file](https://github.com/ILLGrenoble/takin/blob/master/data/instruments/in8_cu200_pg002.taz).
+
+## References
+(Liu 2024) [Z. Liu, _et al._, Phys. Rev. Lett. **133**, 156702 (2024), DOI: 10.1103/PhysRevLett.133.156702](https://doi.org/10.1103/PhysRevLett.133.156702).
+
+(Weber 2026) [T. Weber, _et al._, Phys. Rev. B. (accepted, 2026), DOI: 10.1103/g8sv-69pb](https://doi.org/10.1103/g8sv-69pb).
+
+
+# Exercise 4: Modelling a real system II
+As another example for modelling complex magnetic structures, we re-create the 
 theoretical model of the compound Cu2OSeO3 given by
 [(Luo 2020)](https://doi.org/10.1103/PhysRevB.101.144411)
 in this exercise and calculate its dynamics.
@@ -207,7 +223,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
 (Luo 2020) [Y. Luo, _et al._, Phys. Rev. B **101**, 144411 (2020), DOI: 10.1103/PhysRevB.101.144411](https://doi.org/10.1103/PhysRevB.101.144411).
 
 
-# Exercise 4: Helix
+# Exercise 5: Helix
 In this exercise we will model a helical spin structure as another example of an incommensurate system besides the antiferromagnetic chain.
 With the helix we can also see one of the limits of linear spin-wave calculations.
 
