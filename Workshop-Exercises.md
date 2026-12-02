@@ -91,7 +91,7 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
 6. Click on "Start Sim." to simulate a resolution convolution using the current parameters.
    They are not yet correct, so the calculated curve will be off.
 
-7. In the "Plot" tab choose an absolute scaling parameter ("Scale") of 22 and an "offset" of 7e-4.
+7. In the "Plot" tab choose an absolute scaling parameter ("Scale") of 0.17 and an "offset" of 7e-4.
    The offset is the background of the instrument, the scaling parameter scales the correlation function,
    which is not normalised by default.
 
@@ -131,7 +131,7 @@ In the convolution dialog, these parameters can be inspected and modified by cli
 
 3. In the parameters dialog ("Parameters...") set the temperature to 50 K and apply the settings.
 
-4. Click "Start Sim." In the "Plot" tab, set the scaling and offset parameters to 30 and 1e-3, respectively.
+4. Click "Start Sim." In the "Plot" tab, set the scaling and offset parameters to 0.2 and 1e-3, respectively.
 
 5. Fit the magnon linewidth by declaring it a fit parameter in the parameters dialog.
 
