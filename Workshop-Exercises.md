@@ -5,7 +5,7 @@ This tutorial was used
   - for the *Takin Workshop 2026* in Garching, Germany.
 
 *Takin* is available via the [ILL's data analysis cluster](https://visa.ill.fr), 
-or can be installed using one of the binary packages [here](https://www.ill.eu/takin).
+or can be installed using one of the binary packages [here](https://www.ill.eu/en/for-ill-users/software-and-scientific-tools/data-reduction/takin-1/).
 
 
 
