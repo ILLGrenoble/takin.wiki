@@ -35,7 +35,7 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Magpi
    This way it can later be used as a parameter for fitting.
    Go to the "Variables" tab, add a new variable named "Jafm" and give it a value, for example 0.5.
 
-6. Clicking on "View..." shows a 3d representation of the magnetic sites and their couplings.
+6. Clicking on "3D Structure..." shows a 3d representation of the magnetic sites and their couplings.
 
 
 ## Exercise 1b: Calculating the dispersion
@@ -49,7 +49,7 @@ First, we create a simple one-dimensional antiferromagnetic spin chain in *Magpi
    using the "Weight Scale", "Min. Weight" and "Max. Weight" fields.
    You can also disable the Bose factor to get a clearer picture: Select "Calculation" in the menu and de-select "Use Bose Factor".
 
-3. Save the model you have created using "File" -> "Save As...", for example under the name "model.magdyn".
+3. Save the model you have created using "File" -> "Save As...", for example under the name "model.magpie".
    We will use it for resolution convolution in the next step.
 
 
@@ -83,7 +83,7 @@ Incommensurate magnetic structures can alternatively be modeled by extended comm
    between the lab and crystal coordinates systems.
 
 4. Select "Magnetic Dynamics [Magpie]" in the field "Model Source". 
-   Click "Browse..." and select the model file that you created in exercise 1b, e.g. "model.magdyn".
+   Click "Browse..." and select the model file that you created in exercise 1b, e.g. "model.magpie".
 
 5. You can change model parameters by clicking on "Parameters...". 
    Choose a linewidth "sigma" of 0.5 meV and a temperature "T" of 10 K and click "Apply".
@@ -112,7 +112,7 @@ To demonstrate both *Takin's* plug-in mechanism and the mathematics of linear sp
 we directly implement a 1d ferromagnetic chain without the *Magpie* program.
 For this purpose, we use a *Python*-based S(Q, E) model, which can be found in the file [fm.py](https://github.com/ILLGrenoble/takin/blob/master/demos/mdanse_school_tut2_fm/fm.py).
 (Further info, for the interested: A fully general, but still minimal *Python* implementation 
-of linear spin-wave theory can be found in [this file](https://github.com/ILLGrenoble/takin-pytools/blob/main/calculation/lswt.py).)
+of linear spin-wave theory can be found in [this file](https://github.com/ILLGrenoble/takin-pytools/blob/main/spinwaves/lswt.py).)
 
 The most important (and only mandatory) interface function for *Takin* is "TakinSqw(h, k, l, E)", 
 which receives the (hkl) coordinates (in rlu) and the energy transfer E (in meV) 
@@ -184,7 +184,7 @@ Save it under the name "model.magpie".
 5. Tick the check box left to "Measurement" and click "..." to choose the data file downloaded above.
 
 6. Select "Magnetic Dynamics [Magpie]" in the field "Model Source". 
-   Click "Browse..." and select the model file that you created in step 1, e.g. "model.magdyn".
+   Click "Browse..." and select the model file that you created in step 1, e.g. "model.magpie".
 
 7. Change model parameters by clicking on "Parameters...". 
    Choose a linewidth "sigma" of 0.5 meV and a temperature "T" of 10 K and click "Apply".
