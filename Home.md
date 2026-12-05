@@ -37,5 +37,6 @@ Additional documentation for the magnon calculation software that *Takin* uses c
    - [Uniform Grid File Format](Uniform-Grid-Files)
 7. Links
     - [Main Code Repository](https://github.com/ILLGrenoble/takin)
+    - [Past Workshops](Past-Workshops)
     - [Historic Repositories](History)
     - [Takin's Website](https://www.ill.eu/en/for-ill-users/software-and-scientific-tools/data-reduction/takin-1/)
